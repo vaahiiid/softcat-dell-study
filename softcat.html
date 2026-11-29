@@ -1,0 +1,1399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Softcat plc · Softcat × Dell study guide</title>
+<meta name="description" content="Study guide on Softcat, Dell Technologies and the Hybrid Platforms Alliance Manager role, by Vahid Mohammadi.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23643466'/%3E%3Cpath d='M32 0v32H0z' fill='%230076CE'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/site.css">
+<style>.v-softcat{--plum:#4A2550;--brand:#643466;--amber:#E8A13A;--cream:#FBF8F4;--ink:#1F1A24;--body:#4A4350;
+--muted:#7A7180;--line:#E8E0E6;--lilac:#F3ECF3;--white:#fff}
+.v-softcat .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:calc(1.4 * var(--u));margin-top:calc(2.6 * var(--u))}
+.v-softcat .st{background:#fff;border-radius:calc(1.2 * var(--u));padding:calc(1.6 * var(--u)) calc(1.8 * var(--u));box-shadow:0 calc(.2 * var(--u)) calc(.8 * var(--u)) rgba(74,37,80,.07)}
+.v-softcat .st b{display:block;font-family:"Inter Display",Inter,sans-serif;font-size:max(11.5px, calc(3.2 * var(--u)));color:var(--plum);font-weight:700;line-height:1;letter-spacing:-.02em}
+.v-softcat .st i{display:inline-block;font-style:normal;font-size:max(11.5px, calc(1 * var(--u)));font-weight:700;color:#7A4B00;background:#FCEBCF;border-radius:calc(2 * var(--u));padding:calc(.15 * var(--u)) calc(.7 * var(--u));margin-top:calc(.8 * var(--u))}
+.v-softcat .st span{display:block;font-size:max(11.5px, calc(1.15 * var(--u)));color:var(--body);line-height:1.35;margin-top:calc(.6 * var(--u))}
+.v-softcat .tl{margin-top:calc(2.6 * var(--u));position:relative}
+.v-softcat .tl .row{display:grid;grid-template-columns:repeat(5,1fr);position:relative;padding-top:calc(1.9 * var(--u))}
+.v-softcat .tl .row+.row{margin-top:calc(1.6 * var(--u))}
+.v-softcat .tl .row:before{content:"";position:absolute;left:0;right:0;top:calc(.55 * var(--u));height:calc(.18 * var(--u));background:#D8C8D9}
+.v-softcat .ev{position:relative;padding-right:calc(1.2 * var(--u))}
+.v-softcat .ev:before{content:"";position:absolute;left:0;top:calc(-1.75 * var(--u));width:calc(1.1 * var(--u));height:calc(1.1 * var(--u));border-radius:50%;background:var(--cream);border:calc(.25 * var(--u)) solid var(--brand)}
+.v-softcat .ev.hi:before{background:var(--amber);border-color:var(--amber)}
+.v-softcat .ev.fut:before{border-style:dashed}
+.v-softcat .ev b{display:block;font-size:max(11.5px, calc(1.45 * var(--u)));color:var(--plum);font-weight:700}
+.v-softcat .ev span{display:block;font-size:max(11.5px, calc(1.08 * var(--u)));color:var(--body);line-height:1.35;margin-top:calc(.15 * var(--u))}
+.v-softcat .mm{display:grid;grid-template-columns:1fr 1.15fr;gap:calc(3 * var(--u));margin-top:calc(2.2 * var(--u))}
+.v-softcat .flow{display:flex;align-items:stretch;gap:calc(.8 * var(--u))}
+.v-softcat .fb{flex:1;background:#fff;border-radius:calc(1 * var(--u));padding:calc(1.1 * var(--u)) calc(1.1 * var(--u));box-shadow:0 calc(.2 * var(--u)) calc(.8 * var(--u)) rgba(74,37,80,.07)}
+.v-softcat .fb.me{background:var(--plum);color:#fff;flex:1.25}
+.v-softcat .fb h4{font-size:max(11.5px, calc(1.2 * var(--u)));color:var(--plum);margin-bottom:calc(.4 * var(--u))}
+.v-softcat .fb.me h4{color:#fff}
+.v-softcat .fb p{font-size:max(11.5px, calc(1.02 * var(--u)));line-height:1.38;color:var(--body)}
+.v-softcat .fb.me p{color:#E5D6E6}
+.v-softcat .ar{align-self:center;color:var(--amber);font-size:max(11.5px, calc(2 * var(--u)));font-weight:700}
+.v-softcat .earn{margin-top:calc(1.4 * var(--u))}
+.v-softcat .earn h5,.v-softcat .fn h5,.v-softcat .tech h5{font-size:max(11.5px, calc(1.05 * var(--u)));letter-spacing:.14em;text-transform:uppercase;color:var(--brand);font-weight:700;margin-bottom:calc(.7 * var(--u))}
+.v-softcat .earn div{display:flex;gap:calc(.9 * var(--u));align-items:flex-start;padding:calc(.55 * var(--u)) 0;border-bottom:1px solid var(--line);font-size:max(11.5px, calc(1.12 * var(--u)));color:var(--body);line-height:1.35}
+.v-softcat .earn div em{flex:none;width:calc(1.9 * var(--u));height:calc(1.9 * var(--u));border-radius:50%;background:var(--lilac);color:var(--brand);font-style:normal;font-weight:700;font-size:max(11.5px, calc(1 * var(--u)));display:flex;align-items:center;justify-content:center}
+.v-softcat .earn b{color:var(--plum)}
+.v-softcat .fn .bar{display:grid;grid-template-columns:calc(13 * var(--u)) 1fr calc(7.5 * var(--u));align-items:center;gap:calc(1 * var(--u));margin-bottom:calc(.75 * var(--u))}
+.v-softcat .fn .bar span{font-size:max(11.5px, calc(1.12 * var(--u)));color:var(--ink);font-weight:600;line-height:1.2}
+.v-softcat .fn .bar span small{display:block;font-weight:400;color:var(--muted);font-size:max(11.5px, calc(.92 * var(--u)))}
+.v-softcat .fn .bar i{display:block;height:calc(2.3 * var(--u));border-radius:calc(.5 * var(--u));background:var(--brand)}
+.v-softcat .fn .bar b{font-size:max(11.5px, calc(1.35 * var(--u)));color:var(--plum);text-align:right}
+.v-softcat .fn .bar b small{display:block;font-size:max(11.5px, calc(.92 * var(--u)));color:#0F7A3B;font-weight:600}
+.v-softcat .tech{margin-top:calc(1.4 * var(--u))}
+.v-softcat .stk{display:flex;height:calc(3 * var(--u));border-radius:calc(.6 * var(--u));overflow:hidden}
+.v-softcat .stk div{display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:max(11.5px, calc(1.15 * var(--u)))}
+.v-softcat .tlg{display:grid;grid-template-columns:repeat(3,1fr);gap:calc(1 * var(--u));margin-top:calc(.8 * var(--u))}
+.v-softcat .tlg div{font-size:max(11.5px, calc(1.02 * var(--u)));color:var(--body);line-height:1.35}
+.v-softcat .tlg b{color:var(--plum)}
+.v-softcat .vl{display:grid;grid-template-columns:1fr 1fr;gap:calc(.5 * var(--u)) calc(.7 * var(--u));margin:calc(.3 * var(--u)) 0 calc(.5 * var(--u))}
+.v-softcat .vl img{height:calc(1.9 * var(--u));max-width:100%;object-fit:contain;object-position:left center}
+.v-softcat .mel{height:calc(1.9 * var(--u));margin:calc(.2 * var(--u)) 0 calc(.6 * var(--u));display:block}
+.v-softcat .world h5{font-size:max(11.5px, calc(1.05 * var(--u)));letter-spacing:.14em;text-transform:uppercase;color:var(--brand);font-weight:700;margin-bottom:calc(.8 * var(--u))}
+.v-softcat .wb{display:grid;grid-template-columns:calc(11.5 * var(--u)) 1fr calc(13 * var(--u));align-items:center;gap:calc(.9 * var(--u));margin-bottom:calc(.62 * var(--u))}
+.v-softcat .wb span{font-size:max(11.5px, calc(1.1 * var(--u)));color:var(--ink);font-weight:600;line-height:1.15}
+.v-softcat .wb span small{display:block;font-weight:400;color:var(--muted);font-size:max(11.5px, calc(.88 * var(--u)))}
+.v-softcat .wb .tr{height:calc(1.9 * var(--u));background:rgba(100,52,102,.07);border-radius:calc(.4 * var(--u));overflow:hidden}
+.v-softcat .wb .tr i{display:block;height:100%;background:#B79AB8;border-radius:calc(.4 * var(--u))}
+.v-softcat .wb.me .tr i{background:var(--amber)}
+.v-softcat .wb.me span{color:var(--plum)}
+.v-softcat .wb b{font-size:max(11.5px, calc(1.2 * var(--u)));color:var(--plum);text-align:right;line-height:1.15}
+.v-softcat .wb b small{display:block;font-size:max(11.5px, calc(.82 * var(--u)));color:var(--muted);font-weight:400}
+.v-softcat .wn{margin-top:calc(.9 * var(--u));font-size:max(11.5px, calc(1.08 * var(--u)));color:var(--body);line-height:1.4;background:#fff;border-left:calc(.3 * var(--u)) solid var(--amber);padding:calc(.7 * var(--u)) calc(1.1 * var(--u));border-radius:calc(.3 * var(--u))}
+.v-softcat .wlg{height:calc(1.5 * var(--u));max-width:calc(10 * var(--u));object-fit:contain;display:block;margin-bottom:calc(.15 * var(--u))}
+.v-softcat .wlg.wm{display:inline-block;height:calc(1.3 * var(--u));vertical-align:calc(-.25 * var(--u));margin:0 calc(.4 * var(--u)) 0 0}
+.v-softcat .mk{display:grid;grid-template-columns:.8fr 1.2fr;gap:calc(3 * var(--u));margin-top:calc(2.2 * var(--u))}
+.v-softcat .rank h5,.v-softcat .mf h5{font-size:max(11.5px, calc(1.05 * var(--u)));letter-spacing:.14em;text-transform:uppercase;color:var(--brand);font-weight:700;margin-bottom:calc(.8 * var(--u))}
+.v-softcat .rk{display:grid;grid-template-columns:calc(2.6 * var(--u)) 1fr;align-items:center;gap:calc(1 * var(--u));padding:calc(.48 * var(--u)) calc(.8 * var(--u));border-radius:calc(.7 * var(--u))}
+.v-softcat .rk em{font-style:normal;font-weight:700;color:var(--brand);font-size:max(11.5px, calc(1.25 * var(--u)));text-align:center}
+.v-softcat .rk span{font-size:max(11.5px, calc(1.25 * var(--u)));color:var(--ink)}
+.v-softcat .rk span small{color:var(--muted);font-size:max(11.5px, calc(.95 * var(--u)));margin-left:calc(.6 * var(--u))}
+.v-softcat .rk.me{background:var(--plum)}
+.v-softcat .rk.me em,.v-softcat .rk.me span{color:#fff}
+.v-softcat .rk.me span small{color:#E5D6E6}
+.v-softcat .rk:nth-child(even):not(.me){background:rgba(100,52,102,.04)}
+.v-softcat .mf .c{background:#fff;border-radius:calc(1.1 * var(--u));padding:calc(1.3 * var(--u)) calc(1.6 * var(--u));margin-bottom:calc(1.1 * var(--u));box-shadow:0 calc(.2 * var(--u)) calc(.8 * var(--u)) rgba(74,37,80,.07);display:flex;gap:calc(1.4 * var(--u));align-items:center}
+.v-softcat .mf .c b{font-family:"Inter Display",Inter,sans-serif;font-size:max(11.5px, calc(2.6 * var(--u)));color:var(--plum);line-height:1;min-width:calc(9.5 * var(--u))}
+.v-softcat .mf .c span{font-size:max(11.5px, calc(1.12 * var(--u)));color:var(--body);line-height:1.4}
+.v-softcat .mf .c span strong{color:var(--plum)}
+.v-softcat .lg2{height:calc(1.7 * var(--u));max-width:calc(9 * var(--u));object-fit:contain;vertical-align:middle}
+.v-softcat .tb{width:100%;border-collapse:separate;border-spacing:0;margin-top:calc(1.8 * var(--u))}
+.v-softcat .tb th{font-size:max(11.5px, calc(.95 * var(--u)));letter-spacing:.12em;text-transform:uppercase;color:var(--brand);text-align:left;font-weight:700;padding:calc(.6 * var(--u)) calc(.8 * var(--u));border-bottom:calc(.2 * var(--u)) solid var(--plum)}
+.v-softcat .tb td{font-size:max(11.5px, calc(1.1 * var(--u)));color:var(--body);padding:calc(.62 * var(--u)) calc(.8 * var(--u));border-bottom:1px solid var(--line);vertical-align:middle;line-height:1.3}
+.v-softcat .tb td b{color:var(--ink);font-weight:600}
+.v-softcat .tb tr.me td{background:#F6EEF6}
+.v-softcat .tb tr.me td:first-child{box-shadow:inset calc(.35 * var(--u)) 0 0 var(--amber)}
+.v-softcat .pill{display:inline-block;border-radius:calc(2 * var(--u));padding:calc(.2 * var(--u)) calc(.9 * var(--u));font-size:max(11.5px, calc(.95 * var(--u)));font-weight:700;white-space:nowrap}
+.v-softcat .p-y{background:var(--plum);color:#fff}
+.v-softcat .p-s{background:#FCEBCF;color:#7A4B00}
+.v-softcat .p-n{background:#EEE8EE;color:var(--muted)}
+.v-softcat .lgd{display:flex;gap:calc(1.6 * var(--u));align-items:center;font-size:max(11.5px, calc(1.05 * var(--u)));color:var(--body)}
+.v-softcat .lgd span{display:flex;gap:calc(.5 * var(--u));align-items:center}
+.v-softcat .c2{display:grid;grid-template-columns:1fr 1fr;gap:calc(1.4 * var(--u));margin-top:calc(1.8 * var(--u))}
+.v-softcat .c4{display:grid;grid-template-columns:repeat(4,1fr);gap:calc(1.2 * var(--u));margin-top:calc(1.8 * var(--u))}
+.v-softcat .cd{background:#fff;border-radius:calc(1.1 * var(--u));padding:calc(1.3 * var(--u)) calc(1.4 * var(--u));box-shadow:0 calc(.2 * var(--u)) calc(.8 * var(--u)) rgba(74,37,80,.07)}
+.v-softcat .cd h4{font-size:max(11.5px, calc(1.35 * var(--u)));color:var(--plum);margin-bottom:calc(.4 * var(--u))}
+.v-softcat .cd .k{font-size:max(11.5px, calc(.9 * var(--u)));letter-spacing:.12em;text-transform:uppercase;color:var(--brand);font-weight:700;margin-top:calc(.7 * var(--u))}
+.v-softcat .cd p{font-size:max(11.5px, calc(1.05 * var(--u)));color:var(--body);line-height:1.4;margin-top:calc(.25 * var(--u))}
+.v-softcat .cd ul{list-style:none;margin-top:calc(.3 * var(--u))}
+.v-softcat .cd li{font-size:max(11.5px, calc(1.02 * var(--u)));color:var(--body);line-height:1.35;padding:calc(.18 * var(--u)) 0 calc(.18 * var(--u)) calc(1.1 * var(--u));position:relative}
+.v-softcat .cd li:before{content:"";position:absolute;left:0;top:calc(.75 * var(--u));width:calc(.45 * var(--u));height:calc(.45 * var(--u));border-radius:50%;background:var(--amber)}
+.v-softcat .cd .tg{display:inline-block;margin-top:calc(.6 * var(--u))}
+.v-softcat .hp{display:grid;grid-template-columns:1.35fr 1fr;gap:calc(2 * var(--u));margin-top:calc(1.6 * var(--u))}
+.v-softcat .sub{display:grid;grid-template-columns:1fr 1fr;gap:calc(.8 * var(--u))}
+.v-softcat .sb{background:#fff;border-radius:calc(.9 * var(--u));padding:calc(.85 * var(--u)) calc(1.1 * var(--u));box-shadow:0 calc(.15 * var(--u)) calc(.6 * var(--u)) rgba(74,37,80,.06);border-left:calc(.3 * var(--u)) solid var(--brand)}
+.v-softcat .sb b{display:block;font-size:max(11.5px, calc(1.12 * var(--u)));color:var(--plum)}
+.v-softcat .sb span{display:block;font-size:max(11.5px, calc(.98 * var(--u)));color:var(--body);line-height:1.3;margin-top:calc(.1 * var(--u))}
+.v-softcat .vend{background:#fff;border-radius:calc(1.1 * var(--u));padding:calc(1.2 * var(--u)) calc(1.3 * var(--u));box-shadow:0 calc(.2 * var(--u)) calc(.8 * var(--u)) rgba(74,37,80,.07)}
+.v-softcat .vend h5,.v-softcat .svc h5{font-size:max(11.5px, calc(1 * var(--u)));letter-spacing:.14em;text-transform:uppercase;color:var(--brand);font-weight:700;margin-bottom:calc(.8 * var(--u))}
+.v-softcat .vg{display:grid;grid-template-columns:repeat(3,1fr);gap:calc(.9 * var(--u)) calc(.8 * var(--u));align-items:center}
+.v-softcat .vg div{height:calc(2.6 * var(--u));display:flex;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:calc(.6 * var(--u));background:#fff;padding:calc(.3 * var(--u))}
+.v-softcat .vg img{max-height:calc(1.7 * var(--u));max-width:100%;object-fit:contain}
+.v-softcat .vg div.t{font-size:max(11.5px, calc(1 * var(--u)));font-weight:700;color:var(--plum)}
+.v-softcat .svc{margin-top:calc(1 * var(--u));background:var(--plum);border-radius:calc(1.1 * var(--u));padding:calc(1.1 * var(--u)) calc(1.3 * var(--u))}
+.v-softcat .svc h5{color:var(--amber)}
+.v-softcat .svc div{font-size:max(11.5px, calc(1.02 * var(--u)));color:#F1E6F1;line-height:1.5}
+.v-softcat .seg{display:grid;grid-template-columns:repeat(3,1fr);gap:calc(1.4 * var(--u));margin-top:calc(1.8 * var(--u))}
+.v-softcat .sg{background:#fff;border-radius:calc(1.1 * var(--u));padding:calc(1.4 * var(--u)) calc(1.5 * var(--u));box-shadow:0 calc(.2 * var(--u)) calc(.8 * var(--u)) rgba(74,37,80,.07)}
+.v-softcat .sg .n{font-family:"Inter Display",Inter,sans-serif;font-size:max(11.5px, calc(2.8 * var(--u)));font-weight:700;color:var(--plum);line-height:1}
+.v-softcat .sg .g{display:inline-block;margin-left:calc(.6 * var(--u));font-size:max(11.5px, calc(1 * var(--u)));font-weight:700;color:#0F7A3B;vertical-align:middle}
+.v-softcat .sg h4{font-size:max(11.5px, calc(1.35 * var(--u)));color:var(--ink);margin-top:calc(.6 * var(--u))}
+.v-softcat .sg .bar{height:calc(.7 * var(--u));border-radius:calc(.4 * var(--u));background:rgba(100,52,102,.1);margin-top:calc(.7 * var(--u));overflow:hidden}
+.v-softcat .sg .bar i{display:block;height:100%;background:var(--brand)}
+.v-softcat .sg p{font-size:max(11.5px, calc(1.05 * var(--u)));color:var(--body);line-height:1.4;margin-top:calc(.6 * var(--u))}
+.v-softcat .sg small{display:block;font-size:max(11.5px, calc(.92 * var(--u)));color:var(--muted);margin-top:calc(.15 * var(--u))}
+.v-softcat .th{display:inline-block;width:calc(9 * var(--u));height:calc(.9 * var(--u));border-radius:calc(.5 * var(--u));background:#EEE6EE;overflow:hidden;vertical-align:middle}
+.v-softcat .th i{display:block;height:100%;border-radius:calc(.5 * var(--u))}
+.v-softcat .tv{display:inline-block;width:calc(3.6 * var(--u));text-align:right;font-size:max(11.5px, calc(1.05 * var(--u)));color:var(--plum);vertical-align:middle}
+.v-softcat .tl3{display:flex;gap:calc(1.4 * var(--u));align-items:center}
+.v-softcat .tl3 i{display:inline-block;width:calc(1.4 * var(--u));height:calc(.7 * var(--u));border-radius:calc(.4 * var(--u));margin-right:calc(.4 * var(--u));vertical-align:middle}
+.v-softcat .map{position:relative;height:calc(30 * var(--u));margin-top:calc(1.6 * var(--u));margin-left:calc(3 * var(--u));margin-right:calc(14 * var(--u));border-left:calc(.18 * var(--u)) solid #CBB9CC;border-bottom:calc(.18 * var(--u)) solid #CBB9CC}
+.v-softcat .map .q{position:absolute;inset:0;background:linear-gradient(90deg,transparent 49.9%,#E5DAE5 50%,transparent 50.1%),linear-gradient(0deg,transparent 49.9%,#E5DAE5 50%,transparent 50.1%)}
+.v-softcat .dot{position:absolute;transform:translate(-50%,-50%);border-radius:50%;background:rgba(100,52,102,.18);border:calc(.18 * var(--u)) solid var(--brand);display:flex;align-items:center;justify-content:center}
+.v-softcat .dot.me{background:var(--amber);border-color:#B4741C}
+.v-softcat .dl{position:absolute;font-size:max(11.5px, calc(1.05 * var(--u)));font-weight:600;color:var(--plum);white-space:nowrap;transform:translateY(-50%)}
+.v-softcat .ax{position:absolute;font-size:max(11.5px, calc(.95 * var(--u)));color:var(--muted);letter-spacing:.06em}
+.v-softcat .mnote{position:absolute;right:calc(6.5 * var(--u));top:calc(14 * var(--u));width:calc(12.5 * var(--u));font-size:max(11.5px, calc(1 * var(--u)));color:var(--body);line-height:1.45}
+.v-softcat .mnote b{color:var(--plum)}
+.v-softcat .pt4{display:grid;grid-template-columns:1.05fr 1fr;gap:calc(2.4 * var(--u));margin-top:calc(1.6 * var(--u))}
+.v-softcat .pg{display:grid;grid-template-columns:calc(1.6 * var(--u)) 1fr 1fr;grid-template-rows:1fr 1fr calc(1.6 * var(--u));gap:calc(.7 * var(--u));height:calc(28 * var(--u))}
+.v-softcat .pg .yl{writing-mode:vertical-rl;transform:rotate(180deg);font-size:max(11.5px, calc(.9 * var(--u)));color:var(--muted);letter-spacing:.12em;text-transform:uppercase;text-align:center}
+.v-softcat .pg .xl{font-size:max(11.5px, calc(.9 * var(--u)));color:var(--muted);letter-spacing:.12em;text-transform:uppercase;text-align:center;align-self:center}
+.v-softcat .pq{background:#fff;border-radius:calc(1 * var(--u));padding:calc(1 * var(--u)) calc(1.1 * var(--u));box-shadow:0 calc(.15 * var(--u)) calc(.6 * var(--u)) rgba(74,37,80,.06)}
+.v-softcat .pq h5{font-size:max(11.5px, calc(.95 * var(--u)));letter-spacing:.12em;text-transform:uppercase;color:var(--brand);font-weight:700;margin-bottom:calc(.6 * var(--u))}
+.v-softcat .chip{display:inline-block;border:1px solid var(--line);border-radius:calc(2 * var(--u));padding:calc(.25 * var(--u)) calc(.9 * var(--u));font-size:max(11.5px, calc(1 * var(--u)));color:var(--ink);margin:0 calc(.35 * var(--u)) calc(.4 * var(--u)) 0;background:#fff}
+.v-softcat .chip.lgc{padding:calc(.3 * var(--u)) calc(.9 * var(--u));line-height:0}
+.v-softcat .chip.lgc img{height:calc(1.35 * var(--u));max-width:calc(8 * var(--u));object-fit:contain}
+.v-softcat .chip.me{background:var(--plum);color:#fff;border-color:var(--plum);font-weight:700}
+.v-softcat .pq .mv{display:block;font-size:max(11.5px, calc(.95 * var(--u)));color:#B4741C;margin-top:calc(.3 * var(--u));font-weight:600}
+.v-softcat .ad h5{font-size:max(11.5px, calc(1 * var(--u)));letter-spacing:.14em;text-transform:uppercase;font-weight:700;margin-bottom:calc(.5 * var(--u));color:#0F7A3B}
+.v-softcat .ad h5.r{color:#C2410C;margin-top:calc(1 * var(--u))}
+.v-softcat .ad div{font-size:max(11.5px, calc(1.05 * var(--u)));color:var(--body);line-height:1.38;padding:calc(.4 * var(--u)) 0;border-bottom:1px solid var(--line)}
+.v-softcat .ad b{color:var(--plum)}
+.v-softcat .qt2{background:var(--plum)}
+.v-softcat .qt2:after{border-color:rgba(255,255,255,.06)}
+.v-softcat .qk{font-size:max(11.5px, calc(1.2 * var(--u)));letter-spacing:.18em;text-transform:uppercase;color:var(--amber);font-weight:700}
+.v-softcat .qrow{display:flex;gap:calc(3.5 * var(--u));align-items:center;margin-top:calc(3 * var(--u))}
+.v-softcat .qph2{width:calc(14 * var(--u));height:calc(14 * var(--u));border-radius:50%;overflow:hidden;flex:none;border:calc(.4 * var(--u)) solid var(--amber);background:#5C3462;display:flex;align-items:center;justify-content:center}
+.v-softcat .qph2 img{width:calc(14 * var(--u));height:calc(14 * var(--u));object-fit:cover;object-position:center 25%;display:block}
+.v-softcat .qph2 span{color:#F3D9A8;font-weight:700;font-size:max(11.5px, calc(3.4 * var(--u)))}
+.v-softcat .qtx{font-family:"Inter Display",Inter,sans-serif;font-size:max(11.5px, calc(4 * var(--u)));line-height:1.15;color:#fff;font-weight:700;letter-spacing:-.015em}
+.v-softcat .qtx:before{content:"\201C";color:var(--amber)}
+.v-softcat .qtx:after{content:"\201D";color:var(--amber)}
+.v-softcat .qwho{margin-top:calc(1.6 * var(--u));font-size:max(11.5px, calc(1.5 * var(--u)));color:#fff;font-weight:600}
+.v-softcat .qwho span{display:block;font-size:max(11.5px, calc(1.15 * var(--u)));color:#D9C7DA;font-weight:400;margin-top:calc(.2 * var(--u))}
+.v-softcat .qn{display:grid;grid-template-columns:repeat(4,1fr);gap:calc(1.4 * var(--u));margin-top:calc(3 * var(--u));border-top:1px solid rgba(255,255,255,.18);padding-top:calc(1.8 * var(--u))}
+.v-softcat .qn b{display:block;font-family:"Inter Display",Inter,sans-serif;font-size:max(11.5px, calc(2.5 * var(--u)));color:#fff;line-height:1}
+.v-softcat .qn span{display:block;font-size:max(11.5px, calc(1.05 * var(--u)));color:#D9C7DA;margin-top:calc(.5 * var(--u));line-height:1.35}
+.v-softcat .qt2 .pn{background:var(--amber);color:var(--plum)}
+.v-softcat .pp4{display:grid;grid-template-columns:repeat(4,1fr);gap:calc(1.2 * var(--u));margin-top:calc(1 * var(--u))}
+.v-softcat .pc{background:#fff;border-radius:calc(1.1 * var(--u));padding:calc(1.1 * var(--u));box-shadow:0 calc(.2 * var(--u)) calc(.8 * var(--u)) rgba(74,37,80,.07);display:flex;gap:calc(1 * var(--u));align-items:center}
+.v-softcat .ph{width:calc(5.6 * var(--u));height:calc(5.6 * var(--u));border-radius:50%;overflow:hidden;flex:none;background:var(--lilac);display:flex;align-items:center;justify-content:center}
+.v-softcat .ph img{width:100%;height:100%;object-fit:cover;object-position:center 22%}
+.v-softcat .ph.e span{color:var(--brand);font-weight:700;font-size:max(11.5px, calc(1.8 * var(--u)))}
+.v-softcat .pc b{display:block;font-size:max(11.5px, calc(1.2 * var(--u)));color:var(--ink);line-height:1.2}
+.v-softcat .pc i{display:block;font-style:normal;font-size:max(11.5px, calc(.98 * var(--u)));color:var(--brand);font-weight:600;margin-top:calc(.15 * var(--u));line-height:1.25}
+.v-softcat .pc span{display:block;font-size:max(11.5px, calc(.92 * var(--u)));color:var(--muted);margin-top:calc(.2 * var(--u));line-height:1.3}
+.v-softcat .ppl h5{font-size:max(11.5px, calc(1 * var(--u)));letter-spacing:.14em;text-transform:uppercase;color:var(--brand);font-weight:700;margin-top:calc(1.6 * var(--u))}
+.v-softcat .org{display:grid;grid-template-columns:1fr calc(1.1 * var(--u)) 1fr calc(1.1 * var(--u)) 1fr calc(1.1 * var(--u)) 1.2fr;align-items:center;gap:calc(.6 * var(--u));margin-top:calc(.9 * var(--u))}
+.v-softcat .ob{background:#fff;border-radius:calc(.9 * var(--u));padding:calc(.8 * var(--u)) calc(1 * var(--u));box-shadow:0 calc(.15 * var(--u)) calc(.6 * var(--u)) rgba(74,37,80,.06);font-size:max(11.5px, calc(1 * var(--u)));color:var(--body);line-height:1.35}
+.v-softcat .ob b{display:block;font-size:max(11.5px, calc(1.12 * var(--u)));color:var(--plum)}
+.v-softcat .ob.me{background:var(--plum);color:#E5D6E6}
+.v-softcat .ob.me b{color:#fff}
+.v-softcat .oa{color:var(--amber);font-weight:700;font-size:max(11.5px, calc(1.6 * var(--u)));text-align:center}
+.v-softcat .wk{display:flex;gap:calc(.7 * var(--u));flex-wrap:wrap;margin-top:calc(.8 * var(--u))}
+.v-softcat .wk span{background:var(--lilac);color:var(--plum);border-radius:calc(2 * var(--u));padding:calc(.3 * var(--u)) calc(1 * var(--u));font-size:max(11.5px, calc(1 * var(--u)));font-weight:600}
+.v-softcat .cc{display:grid;grid-template-columns:1.4fr 1fr;gap:calc(2.4 * var(--u));margin-top:calc(1.6 * var(--u))}
+.v-softcat .wr{display:flex;gap:calc(1.1 * var(--u));padding:calc(.75 * var(--u)) 0;border-bottom:1px solid var(--line)}
+.v-softcat .wr em{flex:none;width:calc(2.3 * var(--u));height:calc(2.3 * var(--u));border-radius:50%;background:#FBE3D6;color:#C2410C;font-style:normal;font-weight:700;font-size:max(11.5px, calc(1.1 * var(--u)));display:flex;align-items:center;justify-content:center}
+.v-softcat .wr b{display:block;font-size:max(11.5px, calc(1.28 * var(--u)));color:var(--plum);line-height:1.25}
+.v-softcat .wr span{display:block;font-size:max(11.5px, calc(1.05 * var(--u)));color:var(--body);line-height:1.38;margin-top:calc(.12 * var(--u))}
+.v-softcat .big{background:#fff;border-radius:calc(1.1 * var(--u));padding:calc(1.2 * var(--u)) calc(1.4 * var(--u));box-shadow:0 calc(.2 * var(--u)) calc(.8 * var(--u)) rgba(74,37,80,.07);display:flex;gap:calc(1.2 * var(--u));align-items:center}
+.v-softcat .big b{font-family:"Inter Display",Inter,sans-serif;font-size:max(11.5px, calc(2.8 * var(--u)));color:#C2410C;line-height:1}
+.v-softcat .big span{font-size:max(11.5px, calc(1.05 * var(--u)));color:var(--body);line-height:1.35}
+.v-softcat .ans h5{font-size:max(11.5px, calc(1 * var(--u)));letter-spacing:.14em;text-transform:uppercase;color:#0F7A3B;font-weight:700;margin:calc(1.3 * var(--u)) 0 calc(.6 * var(--u))}
+.v-softcat .ans div{border-left:calc(.3 * var(--u)) solid #4D9A6A;padding:calc(.4 * var(--u)) 0 calc(.4 * var(--u)) calc(1.1 * var(--u));margin-bottom:calc(.7 * var(--u));font-size:max(11.5px, calc(1.08 * var(--u)));color:var(--body);line-height:1.4}
+.v-softcat .ans div b{color:var(--plum)}
+.v-softcat .gd{display:grid;grid-template-columns:1fr 1.15fr;gap:calc(2.4 * var(--u));margin-top:calc(1.6 * var(--u))}
+.v-softcat .kv{display:grid;grid-template-columns:1fr 1fr;gap:calc(.9 * var(--u))}
+.v-softcat .kv div{background:#fff;border-radius:calc(1 * var(--u));padding:calc(1 * var(--u)) calc(1.2 * var(--u));box-shadow:0 calc(.15 * var(--u)) calc(.6 * var(--u)) rgba(74,37,80,.06)}
+.v-softcat .kv b{display:block;font-family:"Inter Display",Inter,sans-serif;font-size:max(11.5px, calc(2.2 * var(--u)));color:var(--plum);line-height:1.05}
+.v-softcat .kv span{display:block;font-size:max(11.5px, calc(1 * var(--u)));color:var(--body);line-height:1.35;margin-top:calc(.35 * var(--u))}
+.v-softcat .why h5{font-size:max(11.5px, calc(1 * var(--u)));letter-spacing:.14em;text-transform:uppercase;color:var(--brand);font-weight:700;margin-bottom:calc(.6 * var(--u))}
+.v-softcat .why div{display:flex;gap:calc(1 * var(--u));padding:calc(.6 * var(--u)) 0;border-bottom:1px solid var(--line);font-size:max(11.5px, calc(1.08 * var(--u)));color:var(--body);line-height:1.38}
+.v-softcat .why div em{flex:none;font-style:normal;font-weight:700;color:var(--amber);font-size:max(11.5px, calc(1.2 * var(--u)));width:calc(1.6 * var(--u))}
+.v-softcat .why div b{color:var(--plum)}
+.v-softcat .mine{margin-top:calc(1 * var(--u));background:var(--plum);color:#F1E6F1;border-radius:calc(1 * var(--u));padding:calc(.9 * var(--u)) calc(1.3 * var(--u));font-size:max(11.5px, calc(1.1 * var(--u)));line-height:1.45}
+.v-softcat .mine b{color:var(--amber)}
+.v-softcat .aw{display:grid;grid-template-columns:repeat(5,1fr);gap:calc(1 * var(--u));margin-top:calc(1.8 * var(--u))}
+.v-softcat .awc{background:#fff;border-radius:calc(1 * var(--u));padding:calc(1 * var(--u)) calc(1.1 * var(--u)) calc(1.1 * var(--u));box-shadow:0 calc(.15 * var(--u)) calc(.6 * var(--u)) rgba(74,37,80,.06);min-height:calc(10.5 * var(--u))}
+.v-softcat .awc .lgw{height:calc(3 * var(--u));display:flex;align-items:center}
+.v-softcat .awc .lgw img{max-height:calc(2.8 * var(--u));max-width:calc(10 * var(--u));object-fit:contain}
+.v-softcat .awc .lgw b{font-size:max(11.5px, calc(1.35 * var(--u)));color:var(--plum)}
+.v-softcat .awc span{display:block;font-size:max(11.5px, calc(1 * var(--u)));color:var(--body);line-height:1.38;margin-top:calc(.5 * var(--u))}
+.v-softcat .awc span strong{color:var(--plum)}
+.v-softcat .awc .ar2{display:inline-block;margin-top:calc(.5 * var(--u));font-size:max(11.5px, calc(.88 * var(--u)));font-weight:700;color:#7A4B00;background:#FCEBCF;border-radius:calc(2 * var(--u));padding:calc(.12 * var(--u)) calc(.7 * var(--u))}
+.v-softcat .bg3{display:grid;grid-template-columns:repeat(3,1fr);gap:calc(1.6 * var(--u));margin-top:calc(1.8 * var(--u))}
+.v-softcat .bc h5{font-size:max(11.5px, calc(1 * var(--u)));letter-spacing:.14em;text-transform:uppercase;color:var(--brand);font-weight:700;margin-bottom:calc(.6 * var(--u));padding-bottom:calc(.5 * var(--u));border-bottom:calc(.2 * var(--u)) solid var(--amber)}
+.v-softcat .bi{padding:calc(.55 * var(--u)) 0;border-bottom:1px solid var(--line)}
+.v-softcat .bi b{display:block;font-size:max(11.5px, calc(1.15 * var(--u)));color:var(--plum);line-height:1.25}
+.v-softcat .bi span{display:block;font-size:max(11.5px, calc(1.02 * var(--u)));color:var(--body);line-height:1.38;margin-top:calc(.1 * var(--u))}
+.v-softcat .bi .d{font-family:"Inter Display",Inter,sans-serif;font-size:max(11.5px, calc(1.6 * var(--u)));color:var(--ink);font-weight:700}
+.v-softcat .offs{display:flex;flex-wrap:wrap;gap:calc(.5 * var(--u));margin-top:calc(.3 * var(--u))}
+.v-softcat .offs span{background:#fff;border:1px solid var(--line);border-radius:calc(2 * var(--u));padding:calc(.2 * var(--u)) calc(.8 * var(--u));font-size:max(11.5px, calc(.98 * var(--u)));color:var(--ink)}
+.v-softcat .offs span.hq{background:var(--plum);color:#fff;border-color:var(--plum)}
+.v-softcat .offs span.me{background:#FCEBCF;border-color:#F2CF93;color:#7A4B00;font-weight:700}
+.v-softcat .fin{display:grid;grid-template-columns:1.75fr 1fr;gap:calc(2 * var(--u));margin-top:calc(1.2 * var(--u))}
+.v-softcat .fch{width:100%;height:auto;display:block;margin-top:calc(.6 * var(--u))}
+.v-softcat .fch .gl{stroke:#E5DAE5;stroke-width:1}
+.v-softcat .fch .ax2{font-size:15px;fill:#7A7180;font-family:Inter,sans-serif}
+.v-softcat .fch .b1{fill:#B79AB8}
+.v-softcat .fch .b2{fill:#643466}
+.v-softcat .fch .vl2{font-size:14px;fill:#4A2550;font-weight:700;font-family:Inter,sans-serif}
+.v-softcat .fch .gpl{fill:none;stroke:#E8A13A;stroke-width:4}
+.v-softcat .fch .gpd{fill:#fff;stroke:#E8A13A;stroke-width:3}
+.v-softcat .fch .gpt{font-size:15px;fill:#B4741C;font-weight:700;font-family:Inter,sans-serif}
+.v-softcat .fch .gpt2{font-size:14px;fill:#8A5510;font-weight:700;font-family:Inter,sans-serif;paint-order:stroke;stroke:#fff;stroke-width:4px}
+.v-softcat .flg{display:flex;gap:calc(1.6 * var(--u));font-size:max(11.5px, calc(1 * var(--u)));color:var(--body)}
+.v-softcat .flg i{display:inline-block;width:calc(1 * var(--u));height:calc(1 * var(--u));border-radius:calc(.2 * var(--u));margin-right:calc(.4 * var(--u));vertical-align:calc(-.1 * var(--u))}
+.v-softcat .b1i{background:#B79AB8}
+.v-softcat .gpi{background:#E8A13A}
+.v-softcat .fside{display:flex;flex-direction:column;gap:calc(.9 * var(--u))}
+.v-softcat .fk{background:#fff;border-radius:calc(1 * var(--u));padding:calc(.9 * var(--u)) calc(1.2 * var(--u));box-shadow:0 calc(.15 * var(--u)) calc(.6 * var(--u)) rgba(74,37,80,.06)}
+.v-softcat .fk b{display:block;font-family:"Inter Display",Inter,sans-serif;font-size:max(11.5px, calc(2.1 * var(--u)));color:var(--plum);line-height:1.05}
+.v-softcat .fk span{display:block;font-size:max(11.5px, calc(1 * var(--u)));color:var(--body);line-height:1.35;margin-top:calc(.25 * var(--u))}
+.v-softcat .opt{background:#fff;border-radius:calc(1 * var(--u));padding:calc(.9 * var(--u)) calc(1.2 * var(--u));box-shadow:0 calc(.15 * var(--u)) calc(.6 * var(--u)) rgba(74,37,80,.06)}
+.v-softcat .opt h5{font-size:max(11.5px, calc(.95 * var(--u)));letter-spacing:.12em;text-transform:uppercase;color:var(--brand);font-weight:700;margin-bottom:calc(.5 * var(--u))}
+.v-softcat .og{display:grid;grid-template-columns:repeat(4,1fr);gap:calc(.4 * var(--u)) calc(.6 * var(--u))}
+.v-softcat .og div b{display:block;font-size:max(11.5px, calc(.85 * var(--u)));color:var(--muted)}
+.v-softcat .og div span{display:block;font-size:max(11.5px, calc(1.1 * var(--u)));color:var(--plum);font-weight:700}
+.v-softcat .hk{display:grid;grid-template-columns:repeat(4,1fr);gap:calc(1 * var(--u));margin-top:calc(1.4 * var(--u))}
+.v-softcat .hk .fk b{font-size:max(11.5px, calc(2.6 * var(--u)))}
+.v-softcat .hk .fk em{display:block;font-style:normal;font-size:max(11.5px, calc(.9 * var(--u)));color:var(--muted);margin-top:calc(.3 * var(--u))}
+.v-softcat .hr2{display:grid;grid-template-columns:1.15fr 1fr;gap:calc(1.6 * var(--u));margin-top:calc(1.3 * var(--u))}
+.v-softcat .box{background:#fff;border-radius:calc(1 * var(--u));padding:calc(1 * var(--u)) calc(1.3 * var(--u));box-shadow:0 calc(.15 * var(--u)) calc(.6 * var(--u)) rgba(74,37,80,.06)}
+.v-softcat .box h5{font-size:max(11.5px, calc(.95 * var(--u)));letter-spacing:.12em;text-transform:uppercase;color:var(--brand);font-weight:700;margin-bottom:calc(.6 * var(--u))}
+.v-softcat .rkx{display:flex;align-items:center;gap:calc(.8 * var(--u));margin:calc(.38 * var(--u)) 0;font-size:max(11.5px, calc(1.05 * var(--u)));color:var(--body)}
+.v-softcat .rkx em{font-style:normal;width:calc(1.8 * var(--u));height:calc(1.8 * var(--u));border-radius:50%;background:#EEE8EE;color:var(--muted);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:max(11.5px, calc(.95 * var(--u)));flex:none}
+.v-softcat .rkx.me{background:#F6EEF6;border-radius:calc(.5 * var(--u));padding:calc(.25 * var(--u)) calc(.4 * var(--u));margin-left:calc(-.4 * var(--u));color:var(--ink);font-weight:700}
+.v-softcat .rkx.me em{background:var(--plum);color:#fff}
+.v-softcat .rkx small{margin-left:auto;font-size:max(11.5px, calc(.88 * var(--u)));color:var(--muted)}
+.v-softcat .ls{margin:0;padding:0;list-style:none}
+.v-softcat .ls li{font-size:max(11.5px, calc(1.02 * var(--u)));color:var(--body);line-height:1.38;padding:calc(.32 * var(--u)) 0 calc(.32 * var(--u)) calc(1.2 * var(--u));position:relative;border-bottom:1px solid var(--line)}
+.v-softcat .ls li:last-child{border-bottom:none}
+.v-softcat .ls li:before{content:"";position:absolute;left:0;top:calc(.85 * var(--u));width:calc(.5 * var(--u));height:calc(.5 * var(--u));border-radius:50%;background:var(--amber)}
+.v-softcat .ls li b{color:var(--ink)}
+.v-softcat .pgx{display:grid;grid-template-columns:1fr 1fr;gap:calc(1.2 * var(--u))}
+.v-softcat .pgc{width:100%;height:auto;display:block}
+.v-softcat .pgc .gl{stroke:#E5DAE5;stroke-width:1}
+.v-softcat .pgc .ax{font-size:15px;fill:#7A7180;font-family:Inter,sans-serif}
+.v-softcat .pgc .lm{fill:none;stroke:#643466;stroke-width:4;stroke-linejoin:round}
+.v-softcat .pgc .ld{fill:none;stroke:#E8A13A;stroke-width:4;stroke-linejoin:round}
+.v-softcat .pgc .dm{fill:#fff;stroke:#643466;stroke-width:3}
+.v-softcat .pgc .dd{fill:#fff;stroke:#E8A13A;stroke-width:3}
+.v-softcat .pgc .vm{font-size:14px;fill:#4A2550;font-weight:700;font-family:Inter,sans-serif;paint-order:stroke;stroke:#fff;stroke-width:4px}
+.v-softcat .pgc .vd{font-size:14px;fill:#8A5510;font-weight:700;font-family:Inter,sans-serif;paint-order:stroke;stroke:#fff;stroke-width:4px}
+.v-softcat .pgt{font-size:max(11.5px, calc(1.05 * var(--u)));font-weight:700;color:var(--ink);margin-bottom:calc(.2 * var(--u))}
+.v-softcat .qb{display:flex;align-items:center;gap:calc(.7 * var(--u));margin:calc(.45 * var(--u)) 0;font-size:max(11.5px, calc(1 * var(--u)));color:var(--body)}
+.v-softcat .qb span{width:calc(7.2 * var(--u));flex:none}
+.v-softcat .qb div{flex:1;height:calc(1.3 * var(--u));background:#EEE8EE;border-radius:calc(.3 * var(--u));overflow:hidden}
+.v-softcat .qb i{display:block;height:100%;background:#B79AB8}
+.v-softcat .qb.top i{background:#643466}
+.v-softcat .qb b{width:calc(3 * var(--u));text-align:right;color:var(--plum)}
+.v-softcat .mn{display:grid;grid-template-columns:repeat(3,1fr);gap:calc(.7 * var(--u));margin-top:calc(.8 * var(--u))}
+.v-softcat .mn div{background:#F6EEF6;border-radius:calc(.6 * var(--u));padding:calc(.55 * var(--u)) calc(.7 * var(--u))}
+.v-softcat .mn b{display:block;font-family:"Inter Display",Inter,sans-serif;font-size:max(11.5px, calc(1.7 * var(--u)));color:var(--plum);line-height:1.05}
+.v-softcat .mn span{display:block;font-size:max(11.5px, calc(.85 * var(--u)));color:var(--body);line-height:1.3;margin-top:calc(.15 * var(--u))}
+.v-softcat .why2{margin-top:calc(.9 * var(--u));font-size:max(11.5px, calc(1.02 * var(--u)));color:var(--body);line-height:1.42;background:#fff;border-left:calc(.3 * var(--u)) solid var(--amber);padding:calc(.7 * var(--u)) calc(1.1 * var(--u));border-radius:calc(.3 * var(--u))}
+.v-softcat .gd4{display:grid;grid-template-columns:repeat(4,1fr);gap:calc(.9 * var(--u));margin-top:calc(1.3 * var(--u))}
+.v-softcat .gd4 .fk b{font-size:max(11.5px, calc(2.3 * var(--u)))}
+.v-softcat .pc3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:calc(1.2 * var(--u));margin-top:calc(1.1 * var(--u))}
+.v-softcat .pc3 .box{padding:calc(.9 * var(--u)) calc(1.2 * var(--u))}
+.v-softcat .pros li:before{background:#4D9A6A}
+.v-softcat .cons li:before{background:#C2410C}
+.v-softcat .hrp{display:flex;gap:calc(1 * var(--u));margin-top:calc(.5 * var(--u))}
+.v-softcat .hrp div{flex:1;font-size:max(11.5px, calc(.98 * var(--u)));color:var(--body);line-height:1.35}
+.v-softcat .hrp b{display:block;color:var(--ink)}
+.v-softcat .flow{display:flex;align-items:stretch;gap:calc(.6 * var(--u));margin-top:calc(1.2 * var(--u))}
+.v-softcat .flow div{flex:1;background:#fff;border-radius:calc(.8 * var(--u));padding:calc(.7 * var(--u)) calc(.9 * var(--u));box-shadow:0 calc(.15 * var(--u)) calc(.6 * var(--u)) rgba(74,37,80,.06);font-size:max(11.5px, calc(.95 * var(--u)));color:var(--body);line-height:1.3}
+.v-softcat .flow div b{display:block;font-size:max(11.5px, calc(1.15 * var(--u)));color:var(--plum)}
+.v-softcat .flow div.me{background:var(--plum);color:#EBDDEB}
+.v-softcat .flow div.me b{color:#fff}
+.v-softcat .flow i{align-self:center;font-style:normal;color:var(--amber);font-weight:700;font-size:max(11.5px, calc(1.6 * var(--u)))}
+.v-softcat .bm{display:grid;grid-template-columns:1.6fr 1fr;gap:calc(1.6 * var(--u));margin-top:calc(1.1 * var(--u))}
+.v-softcat .tb2{width:100%;border-collapse:collapse}
+.v-softcat .tb2 th{font-size:max(11.5px, calc(.88 * var(--u)));letter-spacing:.1em;text-transform:uppercase;color:var(--brand);text-align:left;font-weight:700;padding:calc(.45 * var(--u)) calc(.6 * var(--u));border-bottom:calc(.2 * var(--u)) solid var(--plum)}
+.v-softcat .tb2 td{font-size:max(11.5px, calc(1.02 * var(--u)));color:var(--body);padding:calc(.5 * var(--u)) calc(.6 * var(--u));border-bottom:1px solid var(--line);line-height:1.3}
+.v-softcat .tb2 td.n{text-align:right;font-weight:700;color:var(--ink);white-space:nowrap}
+.v-softcat .tb2 th.n{text-align:right}
+.v-softcat .tb2 tr.tot td{border-bottom:none;font-weight:700;color:var(--plum)}
+.v-softcat .qq{background:#fff;border-left:calc(.3 * var(--u)) solid var(--amber);border-radius:calc(.3 * var(--u));padding:calc(.7 * var(--u)) calc(1 * var(--u));font-size:max(11.5px, calc(1.02 * var(--u)));color:var(--body);line-height:1.4;margin-top:calc(.8 * var(--u))}
+.v-softcat .qq b{color:var(--plum)}
+.v-softcat .c3{display:grid;grid-template-columns:1.1fr .9fr 1fr;gap:calc(1.1 * var(--u));margin-top:calc(1.2 * var(--u))}
+.v-softcat .rr{display:flex;align-items:center;gap:calc(.6 * var(--u));padding:calc(.34 * var(--u)) 0;border-bottom:1px solid var(--line);font-size:max(11.5px, calc(.98 * var(--u)));color:var(--body);line-height:1.3}
+.v-softcat .rr:last-child{border-bottom:none}
+.v-softcat .rr .pill{font-size:max(11.5px, calc(.8 * var(--u)));padding:calc(.12 * var(--u)) calc(.6 * var(--u));margin-left:auto}
+.v-softcat .rr.hl{background:#FCEBCF;border-radius:calc(.4 * var(--u));padding:calc(.34 * var(--u)) calc(.5 * var(--u));margin:0 calc(-.5 * var(--u));color:var(--ink);font-weight:600}
+.v-softcat .rr small{display:block;font-size:max(11.5px, calc(.8 * var(--u)));color:var(--muted);letter-spacing:.1em;text-transform:uppercase;font-weight:700}
+.v-softcat .p-r{background:#FBE3D6;color:#C2410C}
+.v-softcat .cg{display:grid;grid-template-columns:1fr 1.15fr;gap:calc(1.6 * var(--u));margin-top:calc(1.2 * var(--u))}
+.v-softcat .nw{display:grid;grid-template-columns:1.55fr 1fr;gap:calc(1.6 * var(--u));margin-top:calc(1.2 * var(--u))}
+.v-softcat .ni{display:flex;gap:calc(1 * var(--u));padding:calc(.6 * var(--u)) 0;border-bottom:1px solid var(--line)}
+.v-softcat .ni:last-child{border-bottom:none}
+.v-softcat .ni em{flex:none;width:calc(6.2 * var(--u));font-style:normal;font-size:max(11.5px, calc(.9 * var(--u)));font-weight:700;color:var(--brand);letter-spacing:.04em;padding-top:calc(.15 * var(--u))}
+.v-softcat .ni div{font-size:max(11.5px, calc(1.02 * var(--u)));color:var(--body);line-height:1.4}
+.v-softcat .ni div b{color:var(--ink)}
+.v-softcat .pini{display:grid;place-items:center;width:100%;height:auto;aspect-ratio:1;border-radius:50%;background:var(--accbg,#EEE);color:var(--accd,#333);font:700 calc(2 * var(--u)) Inter}</style>
+</head>
+<body class="p-guide t-softcat">
+<header class="hdr dark">
+  <a class="logo" href="index.html"><span class="mk">S·D</span><span>Softcat × Dell<small>Study guide · Vahid Mohammadi</small></span></a>
+  <nav class="nav"><a href="index.html" class="">Home</a><a href="dell.html" class=""><i style=background:#0076CE></i>Dell</a><a href="softcat.html" class="on"><i style=background:#643466></i>Softcat</a><a href="role.html" class=""><i style=background:#E8A13A></i>The role</a><a href="cv.html" class=""><i style=background:#16111C></i>My CV</a></nav>
+  <span class="hsp"></span>
+  <button class="sbtn" data-search aria-label="Search"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Search</span><kbd>/</kbd></button>
+  <button class="mbtn" aria-label="Menu"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <div class="prog"></div>
+</header>
+<section class="ghero"><div class="wrap"><div class="lg"><img src="assets/img/logo-softcat.png" alt="Softcat plc"></div><h1>Softcat plc</h1>
+<p class="lead">Softcat is the UK's largest IT reseller: it helps organisations choose, buy, install and run technology made by other companies.</p>
+<div class="chips"><span>27 topics</span><span>Data and explanation side by side</span><span>November 2026</span></div></div></section>
+<div class="wrap glay">
+<aside class="toc"><div class="toch">Topics<span>27</span></div><ol><li><a href="#t-01"><b>01</b>About this guide</a></li><li><a href="#t-02"><b>02</b>Softcat at a glance</a></li><li><a href="#t-03"><b>03</b>How Softcat makes money</a></li><li><a href="#t-04"><b>04</b>Position in the market</a></li><li><a href="#t-05"><b>05</b>Portfolio · solution areas</a></li><li><a href="#t-06"><b>06</b>Portfolio · services and buying routes</a></li><li><a href="#t-07"><b>07</b>Hybrid Platforms</a></li><li><a href="#t-08"><b>08</b>The other four areas</a></li><li><a href="#t-09"><b>09</b>Services in detail</a></li><li><a href="#t-10"><b>10</b>Customers and sectors</a></li><li><a href="#t-11"><b>11</b>Competitors in the UK</a></li><li><a href="#t-12"><b>12</b>Competitive map</a></li><li><a href="#t-13"><b>13</b>Competitive advantage · UK</a></li><li><a href="#t-14"><b>14</b>Competitive advantage · global</a></li><li><a href="#t-15"><b>15</b>Financial track record</a></li><li><a href="#t-16"><b>16</b>Business model in depth</a></li><li><a href="#t-17"><b>17</b>Share price history</a></li><li><a href="#t-18"><b>18</b>In the CEO's own words</a></li><li><a href="#t-19"><b>19</b>People to know</a></li><li><a href="#t-20"><b>20</b>Current market concern</a></li><li><a href="#t-21"><b>21</b>Risks and concentration</a></li><li><a href="#t-22"><b>22</b>The big topic: GDT</a></li><li><a href="#t-23"><b>23</b>Oakland: the first acquisition</a></li><li><a href="#t-24"><b>24</b>Key vendors and awards</a></li><li><a href="#t-25"><b>25</b>Vendor money and distributors</a></li><li><a href="#t-26"><b>26</b>People and culture in numbers</a></li><li><a href="#t-29"><b>29</b>Latest news</a></li><li><a href="#t-30"><b>30</b>Useful background</a></li></ol></aside>
+<main>
+<div class="mtoc"><select aria-label="Jump to a topic"><option value="t-01">About this guide</option><option value="t-02">02 · Softcat at a glance</option><option value="t-03">03 · How Softcat makes money</option><option value="t-04">04 · Position in the market</option><option value="t-05">05 · Portfolio · solution areas</option><option value="t-06">06 · Portfolio · services and buying routes</option><option value="t-07">07 · Hybrid Platforms</option><option value="t-08">08 · The other four areas</option><option value="t-09">09 · Services in detail</option><option value="t-10">10 · Customers and sectors</option><option value="t-11">11 · Competitors in the UK</option><option value="t-12">12 · Competitive map</option><option value="t-13">13 · Competitive advantage · UK</option><option value="t-14">14 · Competitive advantage · global</option><option value="t-15">15 · Financial track record</option><option value="t-16">16 · Business model in depth</option><option value="t-17">17 · Share price history</option><option value="t-18">18 · In the CEO's own words</option><option value="t-19">19 · People to know</option><option value="t-20">20 · Current market concern</option><option value="t-21">21 · Risks and concentration</option><option value="t-22">22 · The big topic: GDT</option><option value="t-23">23 · Oakland: the first acquisition</option><option value="t-24">24 · Key vendors and awards</option><option value="t-25">25 · Vendor money and distributors</option><option value="t-26">26 · People and culture in numbers</option><option value="t-29">29 · Latest news</option><option value="t-30">30 · Useful background</option></select></div>
+<div class="tools"><span class="switch on" role="switch" aria-checked="true" tabindex="0">Show explanations<i></i></span></div>
+<section class="intro" id="t-01"><h2>About this guide</h2><div class="nb"><h3>The three facts on the cover</h3>
+<ul>
+<li><b>FTSE 250</b> – Softcat's shares trade on the London Stock Exchange and it is one of the 250 companies just below the FTSE 100 by size.</li>
+<li><b>Founded 1993</b> – Peter Kelly started the business more than 30 years ago.</li>
+<li><b>Marlow, UK</b> – the headquarters is in Marlow, Buckinghamshire. A move to Maidenhead is planned for 2028 (<a class="xref" href="#t-30">topic 30</a>).</li>
+</ul>
+<h3>Key words used throughout the deck</h3>
+<ul>
+<li><b>Reseller</b> – a company that buys technology from the companies that make it (vendors) and sells it on to customers.</li>
+<li><b>Value-added reseller (VAR)</b> – a reseller that adds its own expertise: advice, design, installation and support. Softcat describes itself as the UK's largest VAR.</li>
+<li><b>Vendor</b> – the maker of the technology, for example Microsoft, HPE, Cisco or NetApp.</li>
+<li><b>FY26</b> – Softcat's financial year 2026, which ran from 1 August 2025 to 31 July 2026. All main figures in this guide are for this year unless stated.</li>
+</ul>
+<h3>How the deck is organised</h3>
+<ul>
+<li>Slides 02–04: who Softcat is, how it makes money and where it ranks.</li>
+<li>Slides 05–10: what it sells, its services and its customers.</li>
+<li>Slides 11–14: competitors and competitive advantage.</li>
+<li>Slides 15–18: financial track record, business model, share price and the CEO's message.</li>
+<li>Slides 19–25: people, market concern, risks, the two acquisitions, vendors and vendor money.</li>
+<li>Slides 26–28: people, culture and HR.</li>
+<li>Slides 29–30: latest news and useful background.</li>
+</ul>
+<div class="dside">
+<h3>From Dell's side</h3>
+<ul>
+<li><b>Read this guide as a Dell person would</b>: where does Dell fit in each part of Softcat? The blue strip at the bottom of most slides answers that.</li>
+</ul>
+</div>
+<div class="src">This guide explains Softcat. A blue "Dell lens" strip on most slides says what this topic means for Dell. Dell itself has its own deck.</div></div></section>
+<section class="topic" id="t-02">
+ <div class="tph"><span class="tnum">02</span><div><div class="tkick">Softcat at a glance</div><h2>From a mail-order software catalogue to a £4.7bn IT business</h2></div></div>
+ <div class="one"><div><span>In one line</span><p>In about 30 years Softcat grew from a mail-order software catalogue into a £4.7bn IT business with over 3,000 people.</p></div></div>
+ <div class="vcard"><div class="swipe">Swipe sideways to see it all <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="v-softcat"><div class="vwrap"><div class="vz "><div class="stats">
+<div class="st"><b>1993</b><span>Founded by Peter Kelly in High Wycombe as "Software Catalogue"</span></div>
+<div class="st"><b>£4.72bn</b><i>+30.5%</i><span>Gross invoiced income, FY26</span></div>
+<div class="st"><b>3,036</b><span>Employees, 12 offices in the UK, Ireland, USA and Singapore</span></div>
+<div class="st"><b>10,534</b><i>+3.4%</i><span>Corporate and public sector customers</span></div>
+</div>
+<div class="tl">
+<div class="row">
+<div class="ev"><b>1993</b><span>Founded by Peter Kelly</span></div>
+<div class="ev"><b>2005</b><span>Martin Hellawell becomes MD, later CEO</span></div>
+<div class="ev"><b>2006</b><span>Headquarters moves to Marlow</span></div>
+<div class="ev hi"><b>2015</b><span>Lists on the London Stock Exchange (Nov)</span></div>
+<div class="ev"><b>2018</b><span>Graeme Watt becomes CEO</span></div>
+</div>
+<div class="row">
+<div class="ev"><b>2019</b><span>Opens its Birmingham office (Oct)</span></div>
+<div class="ev hi"><b>2023</b><span>Graham Charlton becomes CEO (1 Aug)</span></div>
+<div class="ev"><b>2025</b><span>First acquisition: Oakland, data and AI</span></div>
+<div class="ev hi"><b>2026</b><span>Agrees to buy GDT (US) for $1.05bn</span></div>
+<div class="ev fut"><b>2028</b><span>New HQ in Maidenhead (planned)</span></div>
+</div>
+</div></div></div><div class="vleg"><span>Sources: Softcat FY26 results and analyst presentation (year to 31 July 2026); Softcat RNS (17 Sept 2026); IT Channel Oxygen (20 Nov 2026); company history.</span></div></div></div>
+ <div class="exp open"><button aria-expanded="true"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg> Explanation <small>what every item means</small></button><div class="eb nb"><h3>The four headline numbers</h3>
+<ul>
+<li><b>1993</b> – Peter Kelly founded the company in High Wycombe as "Software Catalogue". The short name "Softcat" comes from those two words.</li>
+<li><b>£4.72bn, up 30.5%</b> – gross invoiced income in FY26. This is the total value billed to customers (explained on <a class="xref" href="#t-03">topic 03</a>).</li>
+<li><b>3,036 employees</b> – at 31 July 2026, across offices in the UK, Ireland, the USA and Singapore.</li>
+<li><b>10,534 customers, up 3.4%</b> – companies and public bodies that bought from Softcat.</li>
+</ul>
+<h3>The timeline, step by step</h3>
+<ul>
+<li><b>1993</b> – founded by Peter Kelly.</li>
+<li><b>2005</b> – Martin Hellawell becomes managing director and later CEO. He led the growth that took Softcat to the stock market.</li>
+<li><b>2006</b> – the headquarters moves to Marlow.</li>
+<li><b>2015</b> – Softcat lists on the London Stock Exchange in November (its IPO, initial public offering).</li>
+<li><b>2018</b> – Graeme Watt becomes CEO.</li>
+<li><b>2019</b> – the Birmingham office opens in October. This is the office closest to the role.</li>
+<li><b>2023</b> – Graham Charlton, previously the finance director (CFO), becomes CEO on 1 August.</li>
+<li><b>2025</b> – the first acquisition in Softcat's history: Oakland, a data and AI consultancy (<a class="xref" href="#t-23">topic 23</a>).</li>
+<li><b>2026</b> – Softcat agrees to buy GDT in the USA for $1.05bn, by far its biggest deal (<a class="xref" href="#t-22">topic 22</a>).</li>
+<li><b>2028</b> – a new headquarters in Maidenhead is planned.</li>
+</ul>
+<h3>What to take away</h3>
+<p>For most of its life Softcat grew on its own, without buying other companies. The last two years changed that: two acquisitions, one of them large and in the US.</p>
+<div class="dside">
+<h3>From Dell's side</h3>
+<ul>
+<li>Softcat has worked with Dell for 15+ years and is in Dell's top partner tier, Titanium Black.</li>
+<li>Softcat's growth story is also a story of growing with big vendors like Dell.</li>
+</ul>
+</div>
+<div class="src">Sources: Softcat FY26 results and analyst presentation; Softcat RNS (17 Sept 2026); IT Channel Oxygen (20 Nov 2026); company history.</div></div></div>
+</section><section class="topic" id="t-03">
+ <div class="tph"><span class="tnum">03</span><div><div class="tkick">How Softcat makes money · FY26</div><h2>A value-added reseller: it sells others' technology, plus its own expertise</h2></div></div>
+ <div class="one"><div><span>In one line</span><p>Softcat earns a margin between the price it pays vendors and the price customers pay, plus vendor rewards and income from its own services.</p></div></div>
+ <div class="vcard"><div class="swipe">Swipe sideways to see it all <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="v-softcat"><div class="vwrap"><div class="vz "><div class="mm"><div>
+<div class="flow">
+<div class="fb" style="flex:1.4"><h4>Vendors</h4><div class="vl"><img src="assets/img/s/5a762760c5.webp"/><img src="assets/img/s/1bb8adbd7d.webp"/><img src="assets/img/s/c907873c20.webp"/><img src="assets/img/s/96959cac75.webp"/></div><p>and many more make the technology.</p></div>
+<div class="ar">›</div>
+<div class="fb me"><img class="mel" src="assets/img/s/cacfed8e57.webp"/><h4 style="display:none">Softcat</h4><p>Advises, designs, buys, delivers and supports.</p></div>
+<div class="ar">›</div>
+<div class="fb"><h4>Customers</h4><p>Companies and public bodies, from small firms to large enterprises.</p></div>
+</div>
+<div class="earn"><h5>Where the money comes from</h5>
+<div><em>1</em><span><b>Margin on resale</b>: the gap between buying and selling price.</span></div>
+<div><em>2</em><span><b>Vendor incentives</b>: rebates and rewards for selling more of a vendor's products.</span></div>
+<div><em>3</em><span><b>Services</b>: design, installation, support and managed services.</span></div>
+</div>
+</div><div>
+<div class="fn"><h5>From total billing to profit</h5>
+<div class="bar"><span>Gross invoiced income<small>everything billed to customers</small></span><i style="width:100%"></i><b>£4,720m<small>+30.5%</small></b></div>
+<div class="bar"><span>Revenue<small>accounting view</small></span><i style="width:41.8%"></i><b>£1,975m<small>+35.4%</small></b></div>
+<div class="bar"><span>Gross profit<small>what Softcat keeps</small></span><i style="width:13.1%"></i><b>£616m<small>+24.7%</small></b></div>
+<div class="bar"><span>Underlying operating profit<small>after running costs</small></span><i style="width:4.6%"></i><b>£215m<small>+19.4%</small></b></div>
+</div>
+<div class="tech"><h5>What it sells: share of gross invoiced income</h5>
+<div class="stk"><div style="width:55%;background:#643466">55%</div><div style="width:30%;background:#9A6A9C">30%</div><div style="width:15%;background:#E8A13A">15%</div></div>
+<div class="tlg"><div><b>Software</b> · +25.3%<br/>Licences and cloud subscriptions</div><div><b>Hardware</b> · +41.6%<br/>Servers, storage, networking, PCs</div><div><b>Services</b> · +30.1%<br/>Own and partner services</div></div>
+</div>
+</div></div></div></div><div class="vleg"><span>Gross profit is 13.1% of gross invoiced income. Revenue is lower than GII because some sales, mainly software, are booked net. Source: Softcat FY26 results (year to 31 July 2026).</span></div></div></div>
+ <div class="exp open"><button aria-expanded="true"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg> Explanation <small>what every item means</small></button><div class="eb nb"><h3>The chain on the left</h3>
+<ul>
+<li><b>Vendors</b> – Microsoft, Dell Technologies, HPE, Cisco and many more make the technology.</li>
+<li><b>Softcat</b> – advises, designs, buys, delivers and supports.</li>
+<li><b>Customers</b> – from small firms to large enterprises and public bodies.</li>
+</ul>
+<h3>Where the money comes from</h3>
+<ul>
+<li><b>Margin on resale</b> – the gap between the buying price and the selling price.</li>
+<li><b>Vendor incentives</b> – rebates and rewards for selling more of a vendor's products (<a class="xref" href="#t-25">topic 25</a> goes deeper).</li>
+<li><b>Services</b> – design, installation, support and managed services.</li>
+</ul>
+<h3>From total billing to profit (FY26)</h3>
+<ul>
+<li><b>Gross invoiced income (GII), £4,720m, up 30.5%</b> – everything billed to customers. Softcat uses this as its main "size" figure.</li>
+<li><b>Revenue, £1,975m, up 35.4%</b> – the accounting figure. It is much lower than GII because for some sales, mainly software, Softcat only counts its margin as revenue (<a class="xref" href="#t-16">topic 16</a> explains this).</li>
+<li><b>Gross profit, £616m, up 24.7%</b> – what Softcat keeps after paying for what it resold. This is the number the sales teams are measured on.</li>
+<li><b>Underlying operating profit, £215m, up 19.4%</b> – what is left after paying staff, offices and other running costs. "Underlying" means one-off items are left out.</li>
+</ul>
+<h3>What it sells</h3>
+<ul>
+<li><b>Software</b> – about 55% of GII, up 25.3%: licences and cloud subscriptions.</li>
+<li><b>Hardware</b> – about 30%, up 41.6%: servers, storage, networking and PCs. The fastest-growing part in FY26.</li>
+<li><b>Services</b> – about 15%, up 30.1%: Softcat's own services and partner services.</li>
+</ul>
+<h3>A useful number to remember</h3>
+<p>Gross profit is 13.1% of GII. In simple terms, for every £100 billed, Softcat keeps about £13 before running costs.</p>
+<div class="dside">
+<h3>From Dell's side</h3>
+<ul>
+<li>Dell hardware counts in full as revenue, so Dell deals make Softcat's revenue grow faster than software deals do.</li>
+<li><b>Hardware is booked "gross"</b>: the full price counts as revenue. Most software is booked "net": only Softcat's margin counts. So £1 of Dell kit adds far more revenue than £1 of Microsoft licences.</li>
+<li>The margin on hardware is thin, so judge Dell deals by gross profit, not revenue.</li>
+</ul>
+</div>
+<div class="src">Source: Softcat FY26 results (year to 31 July 2026).</div></div></div>
+</section><section class="topic" id="t-04">
+ <div class="tph"><span class="tnum">04</span><div><div class="tkick">Position in the market · UK and worldwide</div><h2>No. 1 in the UK, still smaller than the global leaders</h2></div></div>
+ <div class="one"><div><span>In one line</span><p>Softcat is number one in the UK, but CDW in the USA is almost four times its size.</p></div></div>
+ <div class="vcard"><div class="swipe">Swipe sideways to see it all <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="v-softcat"><div class="vwrap"><div class="vz "><div class="mk"><div class="rank"><h5>UK · Oxygen 250 2026 · top 10 by revenue</h5><div class="rk me"><em>1</em><span>Softcat</span></div><div class="rk"><em>2</em><span>Computacenter</span></div><div class="rk"><em>3</em><span>Bytes Technology Group</span></div><div class="rk"><em>4</em><span>CDW UK</span></div><div class="rk"><em>5</em><span>SCC</span></div><div class="rk"><em>6</em><span>Trustmarque</span></div><div class="rk"><em>7</em><span>XMA</span></div><div class="rk"><em>8</em><span>Bell Integration</span></div><div class="rk"><em>9</em><span>Insight</span></div><div class="rk"><em>10</em><span>Advania</span></div></div>
+<div class="world"><h5>Worldwide · large IT solution providers, size in US$</h5><div class="wb"><span>CDW<small>USA</small></span><div class="tr"><i style="width:100.0%"></i></div><b>$22.4bn<small>$22.4bn net sales · 2025</small></b></div><div class="wb"><span><img class="wlg wm" src="assets/img/s/739f3cd63b.webp"/>World Wide Technology<small>USA</small></span><div class="tr"><i style="width:89.3%"></i></div><b>~$20.0bn<small>~$20bn · company-stated</small></b></div><div class="wb"><span>Computacenter<small>UK</small></span><div class="tr"><i style="width:76.3%"></i></div><b>~$17.1bn<small>£13.0bn GII · 2025</small></b></div><div class="wb"><span><img alt="SHI International" class="wlg" src="assets/img/s/8884dad76e.webp"/><small>USA</small></span><div class="tr"><i style="width:71.4%"></i></div><b>~$16.0bn<small>~$16bn revenue · 2025</small></b></div><div class="wb"><span><img alt="Bechtle" class="wlg" src="assets/img/s/e0ce6a9beb.webp"/><small>Germany</small></span><div class="tr"><i style="width:43.3%"></i></div><b>~$9.7bn<small>€8.6bn sales volume · 2025</small></b></div><div class="wb"><span>Insight Enterprises<small>USA</small></span><div class="tr"><i style="width:36.6%"></i></div><b>$8.2bn<small>$8.2bn net sales · 2025</small></b></div><div class="wb me"><span>Softcat<small>UK</small></span><div class="tr"><i style="width:28.1%"></i></div><b>~$6.3bn<small>£4.72bn GII · FY26</small></b></div>
+<div class="wn">Softcat is just over a quarter of CDW's size. The GDT deal (US, $1.05bn) adds a North American business.</div>
+</div></div></div></div><div class="vleg"><span>Sources: Oxygen 250 2026 (IT Channel Oxygen); company results: CDW, Insight (2025 net sales), Computacenter (2025 GII), Bechtle (2025 business volume), Softcat (FY26 GII); WWT and SHI company-stated revenue. Measures differ; US$ conversions approximate (£1≈$1.32–1.34, €1≈$1.13).</span></div></div></div>
+ <div class="exp open"><button aria-expanded="true"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg> Explanation <small>what every item means</small></button><div class="eb nb"><h3>The UK top 10 (Oxygen 250, 2026)</h3>
+<p>The Oxygen 250 is an annual ranking of UK IT channel companies by IT Channel Oxygen, a trade publication. The order is: Softcat, Computacenter, Bytes Technology Group, CDW UK, SCC, Trustmarque, XMA, Bell Integration, Insight and Advania. These are the same rivals covered on <a class="xref" href="#t-11">topics 11–13</a>.</p>
+<h3>Worldwide comparison, in US dollars</h3>
+<ul>
+<li><b>CDW (USA)</b> – $22.4bn net sales, 2025. The largest.</li>
+<li><b>World Wide Technology (USA)</b> – about $20bn, a figure the company states itself (it is private).</li>
+<li><b>Computacenter (UK)</b> – about $17.1bn (£13.0bn GII, 2025). The biggest UK-based rival, with a large business in Germany and the USA.</li>
+<li><b>SHI International (USA)</b> – about $16bn, private.</li>
+<li><b>Bechtle (Germany)</b> – about $9.7bn (€8.6bn business volume, 2025).</li>
+<li><b>Insight Enterprises (USA)</b> – $8.2bn net sales, 2025.</li>
+<li><b>Softcat (UK)</b> – about $6.3bn (£4.72bn GII, FY26).</li>
+</ul>
+<h3>Read this with care</h3>
+<p>Companies measure size in different ways (net sales, GII, business volume), and the dollar figures use approximate exchange rates. The chart shows rough scale, not an exact league table.</p>
+<h3>Why it matters</h3>
+<p>The GDT deal ($1.05bn, <a class="xref" href="#t-22">topic 22</a>) is Softcat's step towards the US market, where most of the global leaders are based.</p>
+<div class="dside">
+<h3>From Dell's side</h3>
+<ul>
+<li>Softcat is one of a small group of top-tier Dell partners in the UK (about 25 at Titanium level).</li>
+<li>Rivals such as CDW, Computacenter and WWT are also Dell Titanium partners. Dell's question is: why should we put more behind Softcat than behind them?</li>
+</ul>
+</div>
+<div class="src">Sources: Oxygen 250 2026; company results for CDW, Insight, Computacenter, Bechtle and Softcat; WWT and SHI company-stated figures. Measures differ; currency conversions approximate.</div></div></div>
+</section><section class="topic" id="t-05">
+ <div class="tph"><span class="tnum">05</span><div><div class="tkick">Softcat portfolio · 1 of 2</div><h2>Five technology priorities, one of them is the role's home</h2></div></div>
+ <div class="one"><div><span>In one line</span><p>Softcat organises everything it sells into five technology areas, and Hybrid Platforms is the home of this role.</p></div></div>
+ <div class="vcard"><div class="swipe">Swipe sideways to see it all <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="v-softcat"><div class="vwrap"><div class="vz "><table class="tb"><tbody><tr><th style="width:19%">Solution area</th><th>What it covers</th><th style="width:31%">Example vendors</th><th style="width:11%">My scope</th></tr><tr class="me"><td><b>Hybrid Platforms</b></td><td>Data centre, private and public cloud, storage, backup and AI infrastructure</td><td>Dell, Microsoft Azure, AWS, HPE, NetApp, Nutanix, VMware, Everpure, Rubrik, Veeam</td><td><span class="pill p-y">Mine</span></td></tr><tr class=""><td><b>Workspace</b></td><td>Devices, collaboration, virtual desktops, device management and lifecycle</td><td>Microsoft, Dell, HP, Lenovo, Apple</td><td><span class="pill p-n">Not mine</span></td></tr><tr class=""><td><b>Cyber Security</b></td><td>Protecting people, networks, platforms and data; managed detection</td><td>CrowdStrike, Sophos, Check Point, Fortinet, Arctic Wolf</td><td><span class="pill p-s">Shared</span></td></tr><tr class=""><td><b>Networking and Connectivity</b></td><td>Office, campus and data-centre networks, Wi-Fi and connectivity</td><td>Cisco, HPE (Aruba, Juniper), Fortinet</td><td><span class="pill p-s">DC only</span></td></tr><tr class=""><td><b>Data, Automation and AI</b></td><td>Data platforms, automation and AI projects (incl. Oakland consultancy)</td><td>Microsoft, Snowflake, ServiceNow, NVIDIA</td><td><span class="pill p-s">Shared</span></td></tr></tbody></table>
+<div style="margin-top:calc(1.4 * var(--u))"><span class="lgd"><span><span class="pill p-y">Mine</span> core of the role</span><span><span class="pill p-s">Shared</span> overlaps with the role</span><span><span class="pill p-n">Not mine</span> other teams</span></span></div></div></div><div class="vleg"><span>Softcat organises its advice, buying and services around five IT priorities (softcat.com). Vendor examples are illustrative, from Softcat partner pages and 2025–26 awards. Scope column is my assessment from the job description.</span></div></div></div>
+ <div class="exp open"><button aria-expanded="true"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg> Explanation <small>what every item means</small></button><div class="eb nb"><h3>The five areas</h3>
+<ul>
+<li><b>Hybrid Platforms (Mine)</b> – data centre, private and public cloud, storage, backup and AI infrastructure. Example vendors: Dell, Microsoft Azure, AWS, HPE, NetApp, Nutanix, VMware, Everpure (the new name of Pure Storage), Rubrik, Veeam.</li>
+<li><b>Workspace (Not mine)</b> – laptops and desktops, collaboration tools, virtual desktops, device management. Example vendors: Microsoft, Dell, HP, Lenovo, Apple.</li>
+<li><b>Cyber Security (Shared)</b> – protecting people, networks, platforms and data, including managed detection. Example vendors: CrowdStrike, Sophos, Check Point, Fortinet, Arctic Wolf.</li>
+<li><b>Networking and Connectivity (DC only)</b> – office, campus and data-centre networks and Wi-Fi. Only the data-centre part touches this role. Example vendors: Cisco, HPE (Aruba, Juniper), Fortinet.</li>
+<li><b>Data, Automation and AI (Shared)</b> – data platforms, automation and AI projects, including the Oakland consultancy. Example vendors: Microsoft, Snowflake, ServiceNow, NVIDIA.</li>
+</ul>
+<h3>What "hybrid" means</h3>
+<p>"Hybrid" means a mix of a customer's own equipment (on-premises, in its own building or data centre) and public cloud services such as Azure or AWS. Most organisations run both, and the Hybrid Platforms team helps them choose what runs where.</p>
+<h3>How to read the scope column</h3>
+<ul>
+<li><b>Mine</b> – the core of the role.</li>
+<li><b>Shared</b> – areas that overlap with the role, for example backup that protects against cyber attack.</li>
+<li><b>DC only</b> – only the data-centre part overlaps, for example switches inside a data centre. Office and Wi-Fi networks are not this role.</li>
+<li><b>Not mine</b> – other teams.</li>
+</ul>
+<div class="dside">
+<h3>From Dell's side</h3>
+<ul>
+<li>Dell sells into Hybrid Platforms (servers, storage, private cloud: this role) and Workspace (PCs). In networking, only data-centre switches overlap.</li>
+<li>Dell is the only big vendor that sits in two of Softcat's areas: Hybrid Platforms (this role) and Workspace (PCs, another team).</li>
+</ul>
+</div>
+<div class="src">Softcat's five priorities come from softcat.com. Vendor examples are illustrative. The scope column is my own assessment from the job description.</div></div></div>
+</section><section class="topic" id="t-06">
+ <div class="tph"><span class="tnum">06</span><div><div class="tkick">Softcat portfolio · 2 of 2</div><h2>Services and buying routes around the technology</h2></div></div>
+ <div class="one"><div><span>In one line</span><p>Around the products, Softcat offers services and easy ways to buy, and these are what keep customers coming back.</p></div></div>
+ <div class="vcard"><div class="swipe">Swipe sideways to see it all <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="v-softcat"><div class="vwrap"><div class="vz "><table class="tb"><tbody><tr><th style="width:24%">Service</th><th>What it is</th><th style="width:11%">My scope</th></tr><tr class="me"><td><b>Professional services</b></td><td>Design, implementation and project management by Softcat consultants</td><td><span class="pill p-y">Mine</span></td></tr><tr class="me"><td><b>Managed and support services</b></td><td>24/7 UK operations centre: Managed Azure, backup and disaster recovery as a service, managed network</td><td><span class="pill p-y">Mine</span></td></tr><tr class=""><td><b>Software licensing</b></td><td>Buying and renewing licences and cloud subscriptions; often Microsoft agreements</td><td><span class="pill p-s">Shared</span></td></tr><tr class=""><td><b>eCAT</b></td><td>Softcat's own online buying platform for everyday purchases and usage reports</td><td><span class="pill p-n">Not mine</span></td></tr><tr class=""><td><b>Lifecycle and supply chain</b></td><td>Storage, configuration, delivery, asset tracking, collection and secure disposal</td><td><span class="pill p-n">Not mine</span></td></tr><tr class=""><td><b>Financial solutions</b></td><td>Ways to spread technology costs over time</td><td><span class="pill p-s">Shared</span></td></tr><tr class=""><td><b>Softcat Global</b></td><td>Delivering products and services to customers' international sites</td><td><span class="pill p-s">Shared</span></td></tr><tr class=""><td><b>Public sector frameworks</b></td><td>Buying routes such as G-Cloud for health, education, government and defence</td><td><span class="pill p-s">Shared</span></td></tr></tbody></table>
+<div style="margin-top:calc(1.1 * var(--u))"><span class="lgd"><span><span class="pill p-y">Mine</span> core of the role</span><span><span class="pill p-s">Shared</span> overlaps with the role</span><span><span class="pill p-n">Not mine</span> other teams</span></span></div></div></div><div class="vleg"><span>Sources: softcat.com services, hybrid cloud, eCAT and supply chain pages; G-Cloud listings. Scope column is my assessment.</span></div></div></div>
+ <div class="exp open"><button aria-expanded="true"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg> Explanation <small>what every item means</small></button><div class="eb nb"><h3>Item by item</h3>
+<ul>
+<li><b>Professional services (Mine)</b> – Softcat consultants design, install and manage projects.</li>
+<li><b>Managed and support services (Mine)</b> – a 24/7 UK operations centre that runs services for customers, such as Managed Azure, backup and disaster recovery as a service, and managed networks.</li>
+<li><b>Software licensing (Shared)</b> – buying and renewing licences and cloud subscriptions, often Microsoft agreements.</li>
+<li><b>eCAT (Not mine)</b> – Softcat's own online buying platform for everyday purchases, with usage reports.</li>
+<li><b>Lifecycle and supply chain (Not mine)</b> – storing, configuring, delivering, tracking, collecting and securely disposing of equipment.</li>
+<li><b>Financial solutions (Shared)</b> – ways for customers to spread the cost of technology over time.</li>
+<li><b>Softcat Global (Shared)</b> – delivering products and services to customers' sites in other countries.</li>
+<li><b>Public sector frameworks (Shared)</b> – pre-approved buying routes such as G-Cloud, used by health, education, government and defence.</li>
+</ul>
+<h3>Terms worth knowing</h3>
+<ul>
+<li><b>As a service</b> – the customer pays a regular fee instead of buying equipment and running it themselves.</li>
+<li><b>Framework</b> – a government-approved list of suppliers and terms. Public bodies can buy from a framework without running a full tender each time.</li>
+</ul>
+<div class="dside">
+<h3>From Dell's side</h3>
+<ul>
+<li><b>Every Dell deal can carry services</b>: Softcat's own (design, install, support) or Dell's (ProDeploy, ProSupport).</li>
+<li>Services are where Softcat earns better margins on a Dell deal. Selling Softcat's own services next to Dell's is part of the job.</li>
+</ul>
+</div>
+<div class="src">Sources: softcat.com services, hybrid cloud, eCAT and supply chain pages; G-Cloud listings. Scope column is my own assessment.</div></div></div>
+</section><section class="topic" id="t-07">
+ <div class="tph"><span class="tnum">07</span><div><div class="tkick">Solution area · Hybrid Platforms</div><h2>Hybrid Platforms: modernise, optimise and protect on-premises and cloud</h2></div></div>
+ <div class="one"><div><span>In one line</span><p>Hybrid Platforms helps customers modernise, run and protect their IT, whether it sits in their own data centre or in the cloud.</p></div></div>
+ <div class="vcard"><div class="swipe">Swipe sideways to see it all <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="v-softcat"><div class="vwrap"><div class="vz "><div class="hp"><div class="sub"><div class="sb"><b>Infrastructure</b><span>Modernise and consolidate data-centre kit</span></div><div class="sb"><b>Private cloud and data centre</b><span>Compute, storage, connectivity, hosting, automation</span></div><div class="sb"><b>Public cloud</b><span>Migrate and modernise; multi-cloud via an aggregator</span></div><div class="sb"><b>Resilience</b><span>Backup, disaster recovery and cyber recovery</span></div><div class="sb"><b>Data management</b><span>Data risk, access control, archiving</span></div><div class="sb"><b>AI infrastructure</b><span>High-performance compute, storage and networking</span></div><div class="sb"><b>Cost optimisation</b><span>FinOps services to cut cloud waste</span></div><div class="sb"><b>Applications</b><span>Modernise apps with microservices and containers</span></div></div><div><div class="vend"><h5>Vendors Softcat names for Hybrid Platforms</h5><div class="vg"><div><img alt="microsoft" src="assets/img/s/5a762760c5.webp"/></div><div><img alt="aws" src="assets/img/s/fbc9d29e00.webp"/></div><div><img alt="dell" src="assets/img/s/3fd1da1044.webp"/></div><div><img alt="vmware" src="assets/img/s/ac2095fd96.webp"/></div><div><img alt="nutanix" src="assets/img/s/cc86ce76de.webp"/></div><div><img alt="everpure" src="assets/img/s/dc7d73489f.webp"/></div><div><img alt="rubrik" src="assets/img/s/91f65cfd3d.webp"/></div><div><img alt="veeam" src="assets/img/s/9deff1b079.webp"/></div><div><img alt="redhat" src="assets/img/s/85ed152488.webp"/></div><div><img alt="cohesity" src="assets/img/s/0a067a5c30.webp"/></div><div><img alt="netapp" src="assets/img/s/849d97053d.webp"/></div><div><img alt="ibm" src="assets/img/s/3deef5ee79.webp"/></div><div class="t">Commvault</div></div></div>
+<div class="svc"><h5>Softcat's own hybrid services</h5><div>Managed Azure Service · Cloud Platform Service (AWS and Azure spend) · Backup as a Service · Disaster Recovery as a Service · Strategic Application Advisory</div></div></div></div></div></div><div class="vleg"><span>Source: softcat.com Hybrid Platform Solutions page (sub-areas, vendor list and named services). Softcat job ads describe Hybrid Platforms as data centre, cloud and edge.</span></div></div></div>
+ <div class="exp open"><button aria-expanded="true"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg> Explanation <small>what every item means</small></button><div class="eb nb"><h3>The eight sub-areas</h3>
+<ul>
+<li><b>Infrastructure</b> – modernise and consolidate data-centre equipment.</li>
+<li><b>Private cloud and data centre</b> – compute, storage, connectivity, hosting and automation.</li>
+<li><b>Public cloud</b> – move workloads to the cloud and use several clouds, buying through an aggregator (a company that bundles cloud services for resellers).</li>
+<li><b>Resilience</b> – backup, disaster recovery and cyber recovery (getting systems back after an attack).</li>
+<li><b>Data management</b> – data risk, access control and archiving.</li>
+<li><b>AI infrastructure</b> – high-performance computers, storage and networking for AI.</li>
+<li><b>Cost optimisation</b> – FinOps services that cut wasted cloud spend. FinOps means managing cloud costs like a finance function.</li>
+<li><b>Applications</b> – modernising software with microservices and containers (breaking big applications into small, portable parts).</li>
+</ul>
+<h3>The vendors Softcat names</h3>
+<p>Microsoft, AWS, Dell, VMware, Nutanix, Everpure, Rubrik, Veeam, Red Hat, Cohesity, NetApp, IBM and Commvault. These are the companies an alliance manager in this area works with.</p>
+<h3>Softcat's own hybrid services</h3>
+<p>Managed Azure Service, Cloud Platform Service (managing AWS and Azure spend), Backup as a Service, Disaster Recovery as a Service, and Strategic Application Advisory.</p>
+<h3>Why it matters</h3>
+<p>Vendors value partners that sell their products and also run services around them. These named services are part of Softcat's case to every Hybrid Platforms vendor.</p>
+<div class="dside">
+<h3>From Dell's side</h3>
+<ul>
+<li>Dell covers almost every sub-area here except public cloud.</li>
+<li><b>Dell sub-areas</b>: infrastructure (PowerEdge servers), private cloud (APEX, Dell Private Cloud), resilience (PowerProtect), data management (PowerScale, ObjectScale) and AI infrastructure (Dell AI Factory).</li>
+<li>Public cloud (Azure, AWS) is the one area where Dell is a partner, not a seller.</li>
+</ul>
+</div>
+<div class="src">Source: softcat.com Hybrid Platform Solutions page. Softcat job adverts describe Hybrid Platforms as data centre, cloud and edge.</div></div></div>
+</section><section class="topic" id="t-08">
+ <div class="tph"><span class="tnum">08</span><div><div class="tkick">Solution areas · the other four</div><h2>Four more areas that often meet Hybrid Platforms in a deal</h2></div></div>
+ <div class="one"><div><span>In one line</span><p>The other four areas are not the job, but they often appear in the same deal as Hybrid Platforms.</p></div></div>
+ <div class="vcard"><div class="swipe">Swipe sideways to see it all <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="v-softcat"><div class="vwrap"><div class="vz "><div class="c4"><div class="cd"><h4>Workspace</h4><p>Collaborate and securely connect people, applications, data and devices.</p><div class="k">Includes</div><ul><li>Laptops, desktops, tablets</li><li>Collaboration and meeting rooms</li><li>Virtual desktops and apps</li><li>Device management and lifecycle</li></ul><span class="tg"><span class="pill p-n">Not mine</span></span></div><div class="cd"><h4>Cyber Security</h4><p>Protect people, networks, platforms and data.</p><div class="k">Includes</div><ul><li>Endpoint and email security</li><li>Network and cloud security</li><li>Managed detection and response</li><li>2026 partner awards: Sophos, Check Point, CrowdStrike, Arctic Wolf</li></ul><span class="tg"><span class="pill p-s">Shared</span></span></div><div class="cd"><h4>Networking and Connectivity</h4><p>Improve productivity and support innovation.</p><div class="k">Includes</div><ul><li>Campus and Wi-Fi networks</li><li>Data-centre and AI networking</li><li>Managed network service (24/7)</li><li>Key vendors: Cisco, HPE, Fortinet</li></ul><span class="tg"><span class="pill p-s">DC only</span></span></div><div class="cd"><h4>Data, Automation and AI</h4><p>Harness data, streamline processes, use insights.</p><div class="k">Includes</div><ul><li>Data platforms and analytics</li><li>Automation of workflows</li><li>AI projects and assistants</li><li>Oakland (bought 2025) adds data consultants</li></ul><span class="tg"><span class="pill p-s">Shared</span></span></div></div>
+<div style="margin-top:calc(1.4 * var(--u));font-size:max(11.5px, calc(1.08 * var(--u)));color:var(--body);line-height:1.45;background:#fff;border-left:calc(.3 * var(--u)) solid var(--amber);padding:calc(.8 * var(--u)) calc(1.2 * var(--u));border-radius:calc(.3 * var(--u))">Overlaps with Hybrid Platforms: <b style="color:var(--plum)">cyber recovery</b> (security), <b style="color:var(--plum)">data-centre networking</b> (networking) and <b style="color:var(--plum)">AI infrastructure</b> (data and AI).</div></div></div><div class="vleg"><span>Sources: softcat.com solution pages; Softcat news on 2026 vendor awards; Oakland acquisition (April 2025). Overlap and scope are my assessment.</span></div></div></div>
+ <div class="exp open"><button aria-expanded="true"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg> Explanation <small>what every item means</small></button><div class="eb nb"><h3>Workspace (Not mine)</h3>
+<p>Helps people work from anywhere: laptops, desktops and tablets; collaboration and meeting rooms; virtual desktops and apps; device management and lifecycle.</p>
+<h3>Cyber Security (Shared)</h3>
+<p>Protects people, networks, platforms and data: endpoint and email security, network and cloud security, and managed detection and response (a team that watches for attacks around the clock). In 2026 Softcat won partner awards from Sophos, Check Point, CrowdStrike and Arctic Wolf.</p>
+<h3>Networking and Connectivity (DC only)</h3>
+<p>Campus and Wi-Fi networks, data-centre and AI networking, and a 24/7 managed network service. Key vendors: Cisco, HPE and Fortinet.</p>
+<h3>Data, Automation and AI (Shared)</h3>
+<p>Data platforms and analytics, workflow automation, AI projects and assistants. Oakland, bought in 2025, adds specialist data consultants.</p>
+<h3>The three overlaps with the role</h3>
+<ul>
+<li><b>Cyber recovery</b> – backup and recovery products sit in Hybrid Platforms but are bought for security reasons.</li>
+<li><b>Data-centre networking</b> – the network inside a data centre is part of any infrastructure project.</li>
+<li><b>AI infrastructure</b> – AI projects need both the data work and the computers, storage and networks underneath.</li>
+</ul>
+<div class="dside">
+<h3>From Dell's side</h3>
+<ul>
+<li>Dell PCs sit in Workspace (Dell EMEA Workspace Partner of the Year 2026). Dell switches and AI networking overlap with Networking.</li>
+<li>The Workspace award was won by the PC side. A Hybrid Platforms award from Dell would be a natural goal for this seat.</li>
+</ul>
+</div>
+<div class="src">Sources: softcat.com solution pages; Softcat news on 2026 vendor awards; Oakland acquisition (April 2025). Overlaps and scope are my own assessment.</div></div></div>
+</section><section class="topic" id="t-09">
+ <div class="tph"><span class="tnum">09</span><div><div class="tkick">Softcat services</div><h2>Services turn a product sale into a long-term relationship</h2></div></div>
+ <div class="one"><div><span>In one line</span><p>A product is sold once; a service keeps Softcat working with the customer for years.</p></div></div>
+ <div class="vcard"><div class="swipe">Swipe sideways to see it all <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="v-softcat"><div class="vwrap"><div class="vz "><div class="c4"><div class="cd"><h4>Professional services</h4><p>Consultants and project managers who design and install solutions.</p><div class="k">Includes</div><ul><li>Advisory and assessment</li><li>Design and implementation</li><li>Technology adoption</li><li>Hybrid, workspace, cyber teams</li></ul></div><div class="cd"><h4>Managed and support</h4><p>Run and support customer IT from a 24/7 UK operations centre.</p><div class="k">Includes</div><ul><li>Support services</li><li>Managed Azure and cloud spend</li><li>Backup and disaster recovery as a service</li><li>Managed network</li></ul></div><div class="cd"><h4>Lifecycle and supply chain</h4><p>Look after devices and kit from delivery to disposal.</p><div class="k">Includes</div><ul><li>Bonded storage and logistics</li><li>Configuration and asset tagging</li><li>Collection and secure disposal</li><li>Real-time asset tracking</li></ul></div><div class="cd"><h4>Buying and licensing</h4><p>Make buying simple and keep licences under control.</p><div class="k">Includes</div><ul><li>eCAT online buying platform</li><li>Software licensing and renewals</li><li>IT asset management</li><li>Financial solutions</li></ul></div></div>
+<div class="c2" style="margin-top:calc(1.3 * var(--u))"><div class="cd"><h4>Services share of the business</h4><p>Services were <b style="color:var(--plum)">15%</b> of gross invoiced income in FY26 and grew <b style="color:var(--plum)">30.1%</b>, with more partner-delivered services.</p></div><div class="cd"><h4>Why it matters for alliances</h4><p>Vendors reward partners that add services to their products, so services strengthen Softcat's position in vendor programmes.</p></div></div></div></div><div class="vleg"><span>Sources: softcat.com services, managed services, lifecycle and supply chain pages; G-Cloud service listings; Softcat FY26 results.</span></div></div></div>
+ <div class="exp open"><button aria-expanded="true"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg> Explanation <small>what every item means</small></button><div class="eb nb"><h3>The five service families</h3>
+<ul>
+<li><b>Professional services</b> – consultants and project managers: advice and assessment, design and implementation, technology adoption, with teams for hybrid, workspace and cyber.</li>
+<li><b>Managed and support</b> – a 24/7 UK operations centre: support services, Managed Azure and cloud spend, backup and disaster recovery as a service, managed network.</li>
+<li><b>Lifecycle and supply chain</b> – bonded storage and logistics, configuration and asset tagging, collection and secure disposal, real-time asset tracking. Bonded storage means Softcat holds equipment securely until the customer needs it.</li>
+<li><b>Buying and licensing</b> – the eCAT platform, software licensing and renewals, IT asset management (keeping track of what the customer owns).</li>
+<li><b>Financial solutions</b> – spreading technology costs over time.</li>
+</ul>
+<h3>The numbers</h3>
+<p>Services were 15% of gross invoiced income in FY26 and grew 30.1%, helped by more services delivered by partners.</p>
+<h3>Why it matters for alliances</h3>
+<p>Vendors reward partners that add services to their products, for example with higher partner tiers and better terms. Strong services therefore strengthen Softcat's position in vendor programmes.</p>
+<div class="dside">
+<h3>From Dell's side</h3>
+<ul>
+<li><b>These services let Softcat handle a Dell deal end to end</b>: design, deliver, install, support and finally recycle the kit.</li>
+</ul>
+</div>
+<div class="src">Sources: softcat.com services, managed services, lifecycle and supply chain pages; G-Cloud listings; Softcat FY26 results.</div></div></div>
+</section><section class="topic" id="t-10">
+ <div class="tph"><span class="tnum">10</span><div><div class="tkick">Who buys from Softcat · FY26</div><h2>Three customer groups, all growing</h2></div></div>
+ <div class="one"><div><span>In one line</span><p>All three customer groups grew, and most growth came from selling more to customers Softcat already has.</p></div></div>
+ <div class="vcard"><div class="swipe">Swipe sideways to see it all <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="v-softcat"><div class="vwrap"><div class="vz "><div class="seg">
+<div class="sg"><span class="n">£2,479m</span><span class="g">+43%</span><h4>Small and medium businesses</h4><div class="bar"><i style="width:52.5%"></i></div><small>53% of gross invoiced income</small><p>The largest group and Softcat's historic core. Thousands of firms served by local account managers across the office network.</p></div>
+<div class="sg"><span class="n">£1,342m</span><span class="g">+11%</span><h4>Public sector</h4><div class="bar"><i style="width:28.4%"></i></div><small>28% of gross invoiced income</small><p>Health, education, central and local government, defence, police and emergency services, often through frameworks such as G-Cloud.</p></div>
+<div class="sg"><span class="n">£899m</span><span class="g">+33%</span><h4>Enterprise</h4><div class="bar"><i style="width:19%"></i></div><small>19% of gross invoiced income</small><p>Large and multinational organisations; supported internationally through Softcat Global and, after GDT, a US business.</p></div>
+</div>
+<div class="c2" style="margin-top:calc(1.4 * var(--u))"><div class="cd"><h4>10,534 customers</h4><p>Corporate and public sector customers at 31 July 2026, up 3.4%.</p></div><div class="cd"><h4>£58.5k gross profit per customer</h4><p>Up 20.6%: most growth comes from selling more to existing customers.</p></div></div></div></div><div class="vleg"><span>Source: Softcat FY26 preliminary results and analyst presentation (year to 31 July 2026). Shares calculated from gross invoiced income by segment.</span></div></div></div>
+ <div class="exp open"><button aria-expanded="true"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg> Explanation <small>what every item means</small></button><div class="eb nb"><h3>The three groups (gross invoiced income, FY26)</h3>
+<ul>
+<li><b>Small and medium businesses</b> – £2,479m, up 43%, about 53% of GII. The largest group and Softcat's original core. Thousands of firms are looked after by local account managers across the office network.</li>
+<li><b>Public sector</b> – £1,342m, up 11%, about 28% of GII. Health, education, central and local government, defence, police and emergency services, often buying through frameworks such as G-Cloud.</li>
+<li><b>Enterprise</b> – £899m, up 33%, about 19% of GII. Large and multinational organisations, supported abroad through Softcat Global and, after GDT, a US business.</li>
+</ul>
+<h3>Two numbers that explain the growth</h3>
+<ul>
+<li>10,534 customers at 31 July 2026, up 3.4%.</li>
+<li>£58.5k gross profit per customer, up 20.6%.</li>
+</ul>
+<p>The customer count grew slowly, while the profit from each customer grew fast. In other words, Softcat's model is to win a customer and then sell them more over time.</p>
+<h3>A note on "SMB"</h3>
+<p>In Softcat's reporting the small and medium group includes many fairly large companies (mid-market). It is not only very small firms.</p>
+<div class="dside">
+<h3>From Dell's side</h3>
+<ul>
+<li>Small and mid-sized firms are Softcat's biggest and fastest-growing group. Softcat was Dell's Small Business Partner of the Year for FY26.</li>
+<li>Dell also wants more small and mid-sized customers. Softcat's reach there is one of its strongest selling points to Dell.</li>
+</ul>
+</div>
+<div class="src">Source: Softcat FY26 preliminary results and analyst presentation. Shares calculated from GII by segment.</div></div></div>
+</section><section class="topic" id="t-11">
+ <div class="tph"><span class="tnum">11</span><div><div class="tkick">Competitors · UK</div><h2>Computacenter and CDW are the closest rivals across the board</h2></div></div>
+ <div class="one"><div><span>In one line</span><p>Computacenter and CDW are the closest rivals across the board; others compete strongly in narrower areas.</p></div></div>
+ <div class="vcard"><div class="swipe">Swipe sideways to see it all <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="v-softcat"><div class="vwrap"><div class="vz "><table class="tb"><tbody><tr><th style="width:21%">Rival</th><th>Where it is strongest</th><th style="width:14%">Hybrid Platforms overlap</th><th style="width:17%">Threat to Softcat</th></tr><tr><td><b>Computacenter</b></td><td>Large enterprise and public sector; strong services and data centre</td><td>High</td><td style="white-space:nowrap"><div class="th"><i style="width:85%;background:#C2410C"></i></div><b class="tv">85%</b></td></tr><tr><td><b>CDW UK</b></td><td>Corporate and public; very broad product range; part of US CDW</td><td>High</td><td style="white-space:nowrap"><div class="th"><i style="width:75%;background:#C2410C"></i></div><b class="tv">75%</b></td></tr><tr><td><b>Bytes Technology Group</b></td><td>Software licensing and Microsoft; public sector (incl. Phoenix)</td><td>Medium</td><td style="white-space:nowrap"><div class="th"><i style="width:70%;background:#C2410C"></i></div><b class="tv">70%</b></td></tr><tr><td><b>SCC</b></td><td>Enterprise and public; managed services and own data centres</td><td>High</td><td style="white-space:nowrap"><div class="th"><i style="width:65%;background:#E8A13A"></i></div><b class="tv">65%</b></td></tr><tr><td><b>Insight</b></td><td>Software, cloud and enterprise customers</td><td>Medium</td><td style="white-space:nowrap"><div class="th"><i style="width:55%;background:#E8A13A"></i></div><b class="tv">55%</b></td></tr><tr><td><b>Trustmarque</b></td><td>Public sector, software and cloud</td><td>Medium</td><td style="white-space:nowrap"><div class="th"><i style="width:50%;background:#E8A13A"></i></div><b class="tv">50%</b></td></tr><tr><td><b>Advania</b></td><td>Microsoft and managed services</td><td>Medium</td><td style="white-space:nowrap"><div class="th"><i style="width:45%;background:#E8A13A"></i></div><b class="tv">45%</b></td></tr><tr><td><b>Bell Integration</b></td><td>Infrastructure services and data-centre projects</td><td>Medium</td><td style="white-space:nowrap"><div class="th"><i style="width:40%;background:#E8A13A"></i></div><b class="tv">40%</b></td></tr><tr><td><b>XMA</b></td><td>Devices and education</td><td>Low</td><td style="white-space:nowrap"><div class="th"><i style="width:35%;background:#4D9A6A"></i></div><b class="tv">35%</b></td></tr></tbody></table></div></div><div class="vleg"><span>Rivals = Oxygen 250 2026 top 10 (UK). Strengths, overlap and threat scores are my estimates from public information, not official figures. Red 70%+, amber 40–69%, green below 40%.</span></div></div></div>
+ <div class="exp open"><button aria-expanded="true"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg> Explanation <small>what every item means</small></button><div class="eb nb"><h3>Rival by rival</h3>
+<ul>
+<li><b>Computacenter, 85% threat</b> – large enterprise and public sector, strong services and data-centre skills. High overlap.</li>
+<li><b>CDW UK, 75%</b> – corporate and public sector, a very broad product range, part of the US giant CDW. High overlap.</li>
+<li><b>Bytes Technology Group, 70%</b> – software licensing and Microsoft, strong in the public sector through its Phoenix business. Medium overlap.</li>
+<li><b>SCC, 65%</b> – enterprise and public sector, managed services and its own data centres. High overlap.</li>
+<li><b>Insight, 55%</b> – software, cloud and enterprise customers. Medium overlap.</li>
+<li><b>Trustmarque, 50%</b> – public sector, software and cloud. Medium overlap.</li>
+<li><b>Advania, 45%</b> – Microsoft and managed services. Medium overlap.</li>
+<li><b>Bell Integration, 40%</b> – infrastructure services and data-centre projects. Medium overlap.</li>
+<li><b>XMA, 35%</b> – devices and education. Low overlap.</li>
+</ul>
+<h3>How to read the colours</h3>
+<p>Red means 70% or more, amber 40–69%, green below 40%.</p>
+<h3>Important caveat</h3>
+<p>The strengths, overlaps and threat scores are my own estimates from public information. They are a way to think about the market, not official figures.</p>
+<div class="dside">
+<h3>From Dell's side</h3>
+<ul>
+<li>Computacenter, CDW and SCC are also top-tier Dell partners, so they compete with Softcat for the same Dell deals.</li>
+<li>When two Titanium partners chase the same deal, Dell's deal registration decides who gets protected pricing. Registering early matters.</li>
+</ul>
+</div>
+<div class="src">Rivals are the Oxygen 250 2026 top 10.</div></div></div>
+</section><section class="topic" id="t-12">
+ <div class="tph"><span class="tnum">12</span><div><div class="tkick">Competitors · positioning map</div><h2>Softcat sits in the middle: big, and balanced between product and services</h2></div></div>
+ <div class="one"><div><span>In one line</span><p>Softcat sits in the middle: large, and balanced between selling products and selling services.</p></div></div>
+ <div class="vcard"><div class="swipe">Swipe sideways to see it all <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="v-softcat"><div class="vwrap"><div class="vz "><div class="map"><div class="q"></div><div class="dot me" style="left:50%;top:8%;width:calc(5.2 * var(--u));height:calc(5.2 * var(--u))"></div><div class="dl" style="left:calc(50% + calc(3.2 * var(--u)));top:8%">Softcat</div><div class="dot" style="left:80%;top:14%;width:calc(5.0 * var(--u));height:calc(5.0 * var(--u))"></div><div class="dl" style="left:calc(80% + calc(3.1 * var(--u)));top:14%">Computacenter</div><div class="dot" style="left:33%;top:38%;width:calc(4.0 * var(--u));height:calc(4.0 * var(--u))"></div><div class="dl" style="left:calc(33% + calc(2.6 * var(--u)));top:38%">CDW UK</div><div class="dot" style="left:14%;top:48%;width:calc(3.4 * var(--u));height:calc(3.4 * var(--u))"></div><div class="dl" style="left:calc(14% + calc(2.3 * var(--u)));top:48%">Bytes</div><div class="dot" style="left:72%;top:52%;width:calc(3.4 * var(--u));height:calc(3.4 * var(--u))"></div><div class="dl" style="left:calc(72% + calc(2.3 * var(--u)));top:52%">SCC</div><div class="dot" style="left:24%;top:70%;width:calc(2.8 * var(--u));height:calc(2.8 * var(--u))"></div><div class="dl" style="left:calc(24% + calc(2.0 * var(--u)));top:70%">Insight</div><div class="dot" style="left:38%;top:78%;width:calc(2.4 * var(--u));height:calc(2.4 * var(--u))"></div><div class="dl" style="left:calc(38% + calc(1.7999999999999998 * var(--u)));top:78%">Trustmarque</div><div class="dot" style="left:62%;top:80%;width:calc(2.4 * var(--u));height:calc(2.4 * var(--u))"></div><div class="dl" style="left:calc(62% + calc(1.7999999999999998 * var(--u)));top:80%">Advania</div><div class="dot" style="left:84%;top:86%;width:calc(2.2 * var(--u));height:calc(2.2 * var(--u))"></div><div class="dl" style="left:calc(84% + calc(1.7000000000000002 * var(--u)));top:86%">Bell Integration</div><div class="dot" style="left:10%;top:88%;width:calc(2.2 * var(--u));height:calc(2.2 * var(--u))"></div><div class="dl" style="left:calc(10% + calc(1.7000000000000002 * var(--u)));top:88%">XMA</div>
+<div class="ax" style="left:0;bottom:calc(-2 * var(--u))">Product and licensing-led</div>
+<div class="ax" style="right:0;bottom:calc(-2 * var(--u))">Services-led</div>
+<div class="ax" style="left:calc(-2.6 * var(--u));top:0;writing-mode:vertical-rl;transform:rotate(180deg)">Larger UK scale ↑</div>
+</div>
+<div class="mnote"><b>How to read it</b><br/>Up = bigger UK business. Right = more of the business comes from services. Circle size = relative scale.<br/><br/><b>Softcat</b> is No. 1 by revenue and sells products, licences and services in a balanced mix.</div></div></div><div class="vleg"><span>Positions are my qualitative assessment from public information (Oxygen 250 2026 ranking, company reports); not measured data.</span></div></div></div>
+ <div class="exp open"><button aria-expanded="true"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg> Explanation <small>what every item means</small></button><div class="eb nb"><h3>How to read the map</h3>
+<ul>
+<li>Up means a bigger UK business.</li>
+<li>Right means more of the business comes from services; left means more comes from products and licences.</li>
+<li>The size of each circle shows relative scale.</li>
+</ul>
+<h3>What the map says</h3>
+<ul>
+<li>Softcat is number one by revenue and has a balanced mix of products, licences and services.</li>
+<li><b>Computacenter and SCC sit further to the right</b>: they run larger service operations.</li>
+<li>Bytes, Trustmarque and Insight lean towards software and licensing.</li>
+<li>XMA leans towards devices.</li>
+</ul>
+<h3>Caveat</h3>
+<p>The positions are my own qualitative assessment from the Oxygen 250 ranking and company reports. They are not measured data.</p>
+<div class="dside">
+<h3>From Dell's side</h3>
+<ul>
+<li>Dell sells through all these resellers. Softcat's strength for Dell is reach into thousands of small and mid-sized customers.</li>
+</ul>
+</div></div></div>
+</section><section class="topic" id="t-13">
+ <div class="tph"><span class="tnum">13</span><div><div class="tkick">Competitive advantage · United Kingdom</div><h2>UK: Softcat wins on culture, customer focus and breadth</h2></div></div>
+ <div class="one"><div><span>In one line</span><p>In the UK, Softcat does not win on price; it wins on people, service and breadth.</p></div></div>
+ <div class="vcard"><div class="swipe">Swipe sideways to see it all <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="v-softcat"><div class="vwrap"><div class="vz "><div class="pt4"><div class="pg">
+<div class="yl">Broad target</div>
+<div class="pq"><h5>Cost leadership</h5><span class="chip">CDW UK</span><span class="chip">XMA</span></div>
+<div class="pq"><h5>Differentiation</h5><span class="chip me">Softcat</span><span class="chip">Computacenter</span><span class="chip">SCC</span><span class="mv">Softcat differentiates on people and service, not price</span></div>
+<div class="yl">Narrow target</div>
+<div class="pq"><h5>Cost focus</h5><span class="chip">Trustmarque</span></div>
+<div class="pq"><h5>Differentiation focus</h5><span class="chip">Bytes</span><span class="chip">Advania</span><span class="chip">Bell Integration</span></div>
+<div></div><div class="xl">Lower cost</div><div class="xl">Uniqueness</div></div>
+<div class="ad"><h5>Where the advantage comes from</h5>
+<div><b>Culture and people.</b> A sales culture built on employee engagement; a Great Place to Work in the UK and Ireland.</div>
+<div><b>Customer depth.</b> Gross profit per customer up 20.6% in FY26.</div>
+<div><b>Breadth.</b> Five technology areas, hundreds of vendors, one account manager.</div>
+<div><b>Vendor standing.</b> Top partner awards from HPE, NetApp, Sophos, CrowdStrike and others in 2026.</div>
+<h5 class="r">Where Softcat is exposed</h5>
+<div><b>Thin margins.</b> Gross profit is only 13.1% of gross invoiced income.</div>
+<div><b>Rising costs.</b> Operating costs grew 27.7%, faster than gross profit.</div>
+<div><b>Rivals with more services.</b> Computacenter and SCC run larger service operations.</div></div></div></div></div><div class="vleg"><span>Framework: Porter's generic strategies. Placement is my assessment from public information; figures from Softcat FY26 results.</span></div></div></div>
+ <div class="exp open"><button aria-expanded="true"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg> Explanation <small>what every item means</small></button><div class="eb nb"><h3>What Porter's grid means</h3>
+<p>Michael Porter, a Harvard professor, said companies win in one of four ways:</p>
+<ul>
+<li><b>Cost leadership</b> – the lowest price across a broad market (here: CDW UK, XMA).</li>
+<li><b>Differentiation</b> – something special across a broad market (here: Softcat, Computacenter, SCC).</li>
+<li><b>Cost focus</b> – low price in a narrow niche (here: Trustmarque).</li>
+<li><b>Differentiation focus</b> – something special in a narrow niche (here: Bytes, Advania, Bell Integration).</li>
+</ul>
+<h3>Where Softcat's advantage comes from</h3>
+<ul>
+<li><b>Culture and people</b> – a sales culture built on employee engagement; a Great Place to Work in the UK and Ireland.</li>
+<li><b>Customer depth</b> – gross profit per customer up 20.6% in FY26.</li>
+<li><b>Breadth</b> – five technology areas, hundreds of vendors, one account manager for the customer.</li>
+<li><b>Vendor standing</b> – top partner awards from HPE, NetApp, Sophos, CrowdStrike and others in 2026.</li>
+</ul>
+<h3>Where Softcat is exposed</h3>
+<ul>
+<li><b>Thin margins</b> – gross profit is only 13.1% of GII.</li>
+<li><b>Rising costs</b> – operating costs grew 27.7%, faster than gross profit.</li>
+<li><b>Rivals with more services</b> – Computacenter and SCC run larger service operations.</li>
+</ul>
+<div class="dside">
+<h3>From Dell's side</h3>
+<ul>
+<li>Softcat competes on service, not price, so Dell deals that need design and support (storage, private cloud, AI) suit it best.</li>
+<li>Dell deals with design and support around them suit Softcat. Simple price-only deals are where rivals can win.</li>
+</ul>
+</div>
+<div class="src">Placement is my assessment from public information; figures from Softcat FY26 results.</div></div></div>
+</section><section class="topic" id="t-14">
+ <div class="tph"><span class="tnum">14</span><div><div class="tkick">Competitive advantage · worldwide</div><h2>Worldwide: GDT turns Softcat into a transatlantic player</h2></div></div>
+ <div class="one"><div><span>In one line</span><p>On the world stage Softcat is small, but GDT turns it into a transatlantic player with a clear niche.</p></div></div>
+ <div class="vcard"><div class="swipe">Swipe sideways to see it all <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="v-softcat"><div class="vwrap"><div class="vz "><div class="pt4"><div class="pg">
+<div class="yl">Broad target</div>
+<div class="pq"><h5>Cost leadership</h5><span class="chip">CDW</span><span class="chip lgc"><img alt="SHI" src="assets/img/s/8884dad76e.webp"/></span></div>
+<div class="pq"><h5>Differentiation</h5><span class="chip lgc"><img alt="WWT" src="assets/img/s/739f3cd63b.webp"/><b style="line-height:1;vertical-align:calc(.35 * var(--u));margin-left:calc(.4 * var(--u));font-size:max(11.5px, calc(1 * var(--u)));color:var(--ink)">WWT</b></span><span class="chip">Computacenter</span><span class="chip">Insight</span></div>
+<div class="yl">Narrow target</div>
+<div class="pq"><h5>Cost focus</h5><span class="chip lgc"><img alt="Bechtle" src="assets/img/s/e0ce6a9beb.webp"/></span><span class="mv">strong in German-speaking Europe</span></div>
+<div class="pq"><h5>Differentiation focus</h5><span class="chip me">Softcat + GDT</span><span class="mv">UK and Ireland breadth plus US data centre and networking</span></div>
+<div></div><div class="xl">Lower cost</div><div class="xl">Uniqueness</div></div>
+<div class="ad"><h5>Where the advantage comes from</h5>
+<div><b>A US platform.</b> GDT brings US enterprise customers and data-centre and networking skills.</div>
+<div><b>Shared vendors.</b> The same big vendors on both sides of the Atlantic.</div>
+<div><b>Delivery hub.</b> GDT's operations centre in Bangalore, India.</div>
+<h5 class="r">Where Softcat is exposed</h5>
+<div><b>Scale gap.</b> CDW is more than three times bigger.</div>
+<div><b>Integration risk.</b> GDT is Softcat's largest deal ever; the first big one outside the UK and Ireland.</div>
+<div><b>Currency.</b> Part of profits will be earned in US dollars.</div></div></div></div></div><div class="vleg"><span>Framework: Porter's generic strategies. Placement is my assessment from public information; GDT details from Softcat RNS (17 Sept 2026) and press coverage.</span></div></div></div>
+ <div class="exp open"><button aria-expanded="true"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg> Explanation <small>what every item means</small></button><div class="eb nb"><h3>The placements</h3>
+<ul>
+<li><b>Cost leadership</b> – CDW, the largest, competing on scale and range.</li>
+<li><b>Differentiation</b> – WWT, Computacenter and Insight, broad players with strong services.</li>
+<li><b>Cost focus</b> – Bechtle, strong in German-speaking Europe.</li>
+<li><b>Differentiation focus</b> – Softcat plus GDT: UK and Ireland breadth plus US data-centre and networking skills.</li>
+</ul>
+<h3>Where the advantage comes from</h3>
+<ul>
+<li><b>A US platform</b> – GDT brings US enterprise customers and data-centre and networking skills.</li>
+<li><b>Shared vendors</b> – the same big vendors work with both companies on both sides of the Atlantic.</li>
+<li><b>A delivery hub</b> – GDT's operations centre in Bangalore, India.</li>
+</ul>
+<h3>Where Softcat is exposed</h3>
+<ul>
+<li><b>Scale gap</b> – CDW is more than three times bigger.</li>
+<li><b>Integration risk</b> – GDT is Softcat's largest deal ever and its first big one outside the UK and Ireland.</li>
+<li><b>Currency</b> – part of the profit will be earned in US dollars, so exchange rates will move the results.</li>
+</ul>
+<div class="dside">
+<h3>From Dell's side</h3>
+<ul>
+<li>GDT's main partners are Cisco, NetApp and NVIDIA, not Dell. Growing Dell inside GDT is an open opportunity.</li>
+<li><b>A possible interview question</b>: "How could Dell grow inside GDT in the US?" Ask it as a question, not as a claim.</li>
+</ul>
+</div>
+<div class="src">Placement is my assessment from public information; GDT details from Softcat RNS (17 Sept 2026) and press coverage.</div></div></div>
+</section><section class="topic" id="t-15">
+ <div class="tph"><span class="tnum">15</span><div><div class="tkick">Financial track record</div><h2>Gross invoiced income more than tripled in seven years</h2></div></div>
+ <div class="one"><div><span>In one line</span><p>GII more than tripled in seven years, and profit grew every single year.</p></div></div>
+ <div class="vcard"><div class="swipe">Swipe sideways to see it all <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="v-softcat"><div class="vwrap"><div class="vz "><div class="fin"><div><div class="flg"><span><i class="b1i"></i>Gross invoiced income (bars, left scale)</span><span><i class="gpi"></i>Gross profit (line, own scale)</span></div><svg class="fch" viewbox="0 0 1000 430"><line class="gl" x1="70" x2="980" y1="390.0" y2="390.0"></line><text class="ax2" text-anchor="end" x="60" y="396.0">£0bn</text><line class="gl" x1="70" x2="980" y1="318.0" y2="318.0"></line><text class="ax2" text-anchor="end" x="60" y="324.0">£1bn</text><line class="gl" x1="70" x2="980" y1="246.0" y2="246.0"></line><text class="ax2" text-anchor="end" x="60" y="252.0">£2bn</text><line class="gl" x1="70" x2="980" y1="174.0" y2="174.0"></line><text class="ax2" text-anchor="end" x="60" y="180.0">£3bn</text><line class="gl" x1="70" x2="980" y1="102.0" y2="102.0"></line><text class="ax2" text-anchor="end" x="60" y="108.0">£4bn</text><line class="gl" x1="70" x2="980" y1="30.0" y2="30.0"></line><text class="ax2" text-anchor="end" x="60" y="36.0">£5bn</text><rect class="b1" height="101.8" rx="5" width="63.7" x="95.0" y="288.2"></rect><text class="vl2" text-anchor="middle" x="126.9" y="278.2">£1.41bn</text><text class="ax2" text-anchor="middle" x="126.9" y="418">FY19</text><rect class="b1" height="118.5" rx="5" width="63.7" x="208.8" y="271.5"></rect><text class="vl2" text-anchor="middle" x="240.6" y="261.5">£1.65bn</text><text class="ax2" text-anchor="middle" x="240.6" y="418">FY20</text><rect class="b1" height="139.6" rx="5" width="63.7" x="322.5" y="250.4"></rect><text class="vl2" text-anchor="middle" x="354.4" y="240.4">£1.94bn</text><text class="ax2" text-anchor="middle" x="354.4" y="418">FY21</text><rect class="b1" height="180.5" rx="5" width="63.7" x="436.3" y="209.5"></rect><text class="vl2" text-anchor="middle" x="468.1" y="199.5">£2.51bn</text><text class="ax2" text-anchor="middle" x="468.1" y="418">FY22</text><rect class="b1" height="184.6" rx="5" width="63.7" x="550.0" y="205.4"></rect><text class="vl2" text-anchor="middle" x="581.9" y="195.4">£2.56bn</text><text class="ax2" text-anchor="middle" x="581.9" y="418">FY23</text><rect class="b1" height="205.4" rx="5" width="63.7" x="663.8" y="184.6"></rect><text class="vl2" text-anchor="middle" x="695.6" y="174.6">£2.85bn</text><text class="ax2" text-anchor="middle" x="695.6" y="418">FY24</text><rect class="b1" height="260.4" rx="5" width="63.7" x="777.5" y="129.6"></rect><text class="vl2" text-anchor="middle" x="809.4" y="119.6">£3.62bn</text><text class="ax2" text-anchor="middle" x="809.4" y="418">FY25</text><rect class="b2" height="339.8" rx="5" width="63.7" x="891.3" y="50.2"></rect><text class="vl2" text-anchor="middle" x="923.1" y="40.2">£4.72bn</text><text class="ax2" text-anchor="middle" x="923.1" y="418">FY26</text><polyline class="gpl" points="240.6,324.7 354.4,313.5 468.1,299.4 581.9,286.5 695.6,274.3 809.4,253.1 923.1,219.3"></polyline><circle class="gpd" cx="240.6" cy="324.7" r="6"></circle><circle class="gpd" cx="354.4" cy="313.5" r="6"></circle><circle class="gpd" cx="468.1" cy="299.4" r="6"></circle><circle class="gpd" cx="581.9" cy="286.5" r="6"></circle><circle class="gpd" cx="695.6" cy="274.3" r="6"></circle><circle class="gpd" cx="809.4" cy="253.1" r="6"></circle><circle class="gpd" cx="923.1" cy="219.3" r="6"></circle><text class="gpt2" text-anchor="middle" x="923.1" y="249.3">GP £616m</text><text class="gpt2" text-anchor="middle" x="240.6" y="354.7">GP £236m</text></svg></div>
+<div class="fside"><div class="fk"><b>×3.3</b><span>GII growth FY19 → FY26</span></div><div class="fk"><b>+30.5%</b><span>FY26 GII growth, the fastest of the period</span></div>
+<div class="opt"><h5>Underlying operating profit</h5><div class="og"><div><b>FY20</b><span>£94m</span></div><div><b>FY21</b><span>£119m</span></div><div><b>FY22</b><span>£136m</span></div><div><b>FY23</b><span>£141m</span></div><div><b>FY24</b><span>£154m</span></div><div><b>FY25</b><span>£180m</span></div><div><b>FY26</b><span>£215m</span></div></div></div>
+<div class="fk"><b>Unbroken</b><span>Organic year-on-year growth in GII, gross profit and operating profit has been a long-standing Softcat claim</span></div></div></div></div></div><div class="vleg"><span>Financial years end 31 July. Sources: Softcat annual reports FY2023–FY2024 (5-year summaries) and FY2025–FY2026 results. FY25–26 operating profit is underlying.</span></div></div></div>
+ <div class="exp open"><button aria-expanded="true"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg> Explanation <small>what every item means</small></button><div class="eb nb"><h3>Reading the chart</h3>
+<ul>
+<li>The bars show GII each year. FY26 is the dark bar.</li>
+<li>The amber line shows gross profit on its own scale, so the two can be compared on one chart.</li>
+</ul>
+<h3>The key numbers</h3>
+<ul>
+<li><b>×3.3</b> – GII growth from FY19 to FY26.</li>
+<li><b>+30.5%</b> – FY26 GII growth, the fastest of the period.</li>
+<li><b>Underlying operating profit</b>: FY20 £94m, FY21 £119m, FY22 £136m, FY23 £141m, FY24 £154m, FY25 £180m, FY26 £215m.</li>
+</ul>
+<h3>The "unbroken growth" story</h3>
+<p>For many years Softcat has said that GII, gross profit and operating profit grew every year, organically, meaning without buying other companies. This record is a big part of how investors see the company. The Oakland and GDT deals change the "organic only" part of that story (<a class="xref" href="#t-20">topic 20</a>).</p>
+<div class="dside">
+<h3>From Dell's side</h3>
+<ul>
+<li>Hardware grew fastest in FY26 (+41.6%), helped by AI demand and memory shortages that pulled server and storage orders forward.</li>
+<li>Part of the FY26 hardware jump was customers buying early before prices rose. That may not repeat.</li>
+</ul>
+</div>
+<div class="src">Financial years end 31 July. Sources: Softcat annual reports FY2023–FY2024 (five-year summaries) and FY2025–FY2026 results. FY25–26 operating profit is underlying.</div></div></div>
+</section><section class="topic" id="t-16">
+ <div class="tph"><span class="tnum">16</span><div><div class="tkick">Business model · how the money flows</div><h2>A reseller's margin: gross profit is the number that matters</h2></div></div>
+ <div class="one"><div><span>In one line</span><p>Softcat should be judged by gross profit, because revenue jumps up and down with the mix of what it sells.</p></div></div>
+ <div class="vcard"><div class="swipe">Swipe sideways to see it all <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="v-softcat"><div class="vwrap"><div class="vz "><div class="flow"><div><b>400+ vendors</b>Make the technology: Microsoft, HPE, NetApp, Cisco and more</div><i>›</i>
+<div><b>Distributors</b>Hold stock and credit; Softcat also buys direct</div><i>›</i>
+<div class="me"><b>Softcat</b>Advises, buys, adds its own services and support, takes a margin</div><i>›</i>
+<div><b>10.5k customers</b>SME, enterprise and public sector</div></div>
+<div class="bm"><div><table class="tb2"><tbody><tr><th>FY26</th><th class="n">Gross invoiced income</th><th class="n">Revenue (IFRS)</th><th>How it is booked</th></tr>
+<tr><td><b>Software</b></td><td class="n">£2,599m</td><td class="n">£279m</td><td>Net: Softcat acts as agent, only its margin counts as revenue</td></tr>
+<tr><td><b>Hardware</b></td><td class="n">£1,405m</td><td class="n">£1,399m</td><td>Gross: Softcat acts as principal</td></tr>
+<tr><td><b>Services</b></td><td class="n">£716m</td><td class="n">£297m</td><td>Own services gross; third-party warranties net</td></tr>
+<tr class="tot"><td>Total</td><td class="n">£4,720m</td><td class="n">£1,975m</td><td>That is why Softcat reports gross invoiced income</td></tr></tbody></table>
+<div class="qq"><b>Rule of thumb:</b> software is about 55% of what customers are billed but only about 14% of revenue. Revenue swings with the mix, so judge Softcat by gross profit.</div></div>
+<div class="fside"><div class="fk"><b>£616m</b><span>Gross profit, 13.1% of gross invoiced income</span></div>
+<div class="fk"><b>£58.5k</b><span>Gross profit per customer, up 20.6%; customer base up 3.4%</span></div>
+<div class="qq" style="margin-top:0">"Gross profit is what we're targeted on." <b>Graham Charlton, 2024</b></div></div></div></div></div><div class="vleg"><span>Sources: Softcat Annual Report 2026 (highlights, note 1.5 revenue recognition, revenue by type); IT Channel Oxygen interview with Graham Charlton (24 Oct 2024). Shares of GII and revenue are our calculation.</span></div></div></div>
+ <div class="exp open"><button aria-expanded="true"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg> Explanation <small>what every item means</small></button><div class="eb nb"><h3>The chain at the top</h3>
+<ul>
+<li><b>400+ vendors make the technology</b>: Microsoft, HPE, NetApp, Cisco and more.</li>
+<li>Distributors hold stock and offer credit. Softcat also buys direct from some vendors.</li>
+<li>Softcat advises, buys, adds its own services and support, and takes a margin.</li>
+<li>10.5k customers across small and medium businesses, enterprise and the public sector.</li>
+</ul>
+<h3>Why revenue and GII are so different</h3>
+<p>Accounting rules (IFRS 15) ask one question for every sale: is Softcat the "principal" (it owns and controls what it sells) or an "agent" (it arranges a sale that the vendor really delivers)?</p>
+<ul>
+<li><b>Software</b> – £2,599m GII but only £279m revenue. For licences and cloud subscriptions Softcat acts as agent, so only its margin counts as revenue.</li>
+<li><b>Hardware</b> – £1,405m GII and £1,399m revenue. Softcat acts as principal, so the full price counts.</li>
+<li><b>Services</b> – £716m GII and £297m revenue. Softcat's own services count in full; third-party warranties count only as margin.</li>
+<li><b>Total</b> – £4,720m GII and £1,975m revenue. This is why Softcat reports GII: it shows the real size of the business.</li>
+</ul>
+<h3>Rule of thumb</h3>
+<p>Software is about 55% of what customers are billed but only about 14% of revenue. When hardware grows fast, as in FY26, revenue jumps even if the business has not changed much.</p>
+<h3>The numbers that matter</h3>
+<ul>
+<li>£616m gross profit, which is 13.1% of GII.</li>
+<li>£58.5k gross profit per customer, up 20.6%; customer numbers up 3.4%.</li>
+<li>"Gross profit is what we're targeted on." Graham Charlton, 2024. The sales teams are measured on gross profit, not on revenue.</li>
+</ul>
+<div class="dside">
+<h3>From Dell's side</h3>
+<ul>
+<li>A Dell deal adds a lot of revenue but a thin margin. Dell rebates and attached services are what lift its gross profit.</li>
+<li>Dell pays rebates for growth and new customers. These rebates and the services attached to a deal turn a thin hardware margin into real profit.</li>
+</ul>
+</div>
+<div class="src">Sources: Softcat Annual Report 2026 (note 1.5 on revenue recognition; revenue by type); IT Channel Oxygen interview with Graham Charlton (24 Oct 2024). Shares are my calculation.</div></div></div>
+</section><section class="topic" id="t-17">
+ <div class="tph"><span class="tnum">17</span><div><div class="tkick">Stock market · LSE: SCT</div><h2>Nearly seven times the IPO price, but down a quarter from its 2026 high</h2></div></div>
+ <div class="one"><div><span>In one line</span><p>The shares are worth nearly seven times their IPO price, but they have fallen about a quarter from this year's high.</p></div></div>
+ <div class="vcard"><div class="swipe">Swipe sideways to see it all <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="v-softcat"><div class="vwrap"><div class="vz "><div class="fin"><div><svg class="fch" viewbox="0 0 1000 430"><line class="gl" x1="70" x2="970" y1="390.0" y2="390.0"></line><text class="ax2" text-anchor="end" x="60" y="396.0">0p</text><line class="gl" x1="70" x2="970" y1="270.0" y2="270.0"></line><text class="ax2" text-anchor="end" x="60" y="276.0">900p</text><line class="gl" x1="70" x2="970" y1="150.0" y2="150.0"></line><text class="ax2" text-anchor="end" x="60" y="156.0">1,800p</text><line class="gl" x1="70" x2="970" y1="30.0" y2="30.0"></line><text class="ax2" text-anchor="end" x="60" y="36.0">2,700p</text><text class="ax2" text-anchor="middle" x="135.9" y="418">2016</text><text class="ax2" text-anchor="middle" x="282.2" y="418">2018</text><text class="ax2" text-anchor="middle" x="428.5" y="418">2020</text><text class="ax2" text-anchor="middle" x="574.9" y="418">2022</text><text class="ax2" text-anchor="middle" x="721.2" y="418">2024</text><text class="ax2" text-anchor="middle" x="867.6" y="418">2026</text><path d="M89.8,358.0 L171.7,351.1 L244.9,321.2 L318.0,312.4 L391.2,238.1 L464.4,207.2 L516.3,88.7 L537.6,150.1 L610.7,232.5 L683.9,208.4 L757.1,186.3 L830.2,200.4 L878.5,105.5 L896.8,176.7 L896.8,390.0 L89.8,390.0 Z" fill="rgba(100,52,102,.10)"></path><path d="M89.8,358.0 L171.7,351.1 L244.9,321.2 L318.0,312.4 L391.2,238.1 L464.4,207.2 L516.3,88.7 L537.6,150.1 L610.7,232.5 L683.9,208.4 L757.1,186.3 L830.2,200.4 L878.5,105.5 L896.8,176.7" fill="none" stroke="#643466" stroke-linejoin="round" stroke-width="4"></path><circle class="gpd" cx="89.8" cy="358.0" r="6"></circle><text class="vl2" text-anchor="start" x="97.8" y="318.0">240p</text><text class="ax2" text-anchor="start" x="97.8" y="336.0">IPO, Nov 2015</text><circle class="gpd" cx="516.3" cy="88.7" r="6"></circle><text class="vl2" text-anchor="middle" x="516.3" y="52.7">2,260p</text><text class="ax2" text-anchor="middle" x="516.3" y="70.7">All-time high, Sept 2021</text><circle class="gpd" cx="610.7" cy="232.5" r="6"></circle><text class="vl2" text-anchor="middle" x="610.7" y="272.5">~1,180p</text><text class="ax2" text-anchor="middle" x="610.7" y="290.5">End 2022</text><circle class="gpd" cx="878.5" cy="105.5" r="6"></circle><text class="vl2" text-anchor="middle" x="878.5" y="69.5">2,134p</text><text class="ax2" text-anchor="middle" x="878.5" y="87.5">2026 high</text><circle class="gpd" cx="896.8" cy="176.7" r="6"></circle><text class="vl2" text-anchor="end" x="892.8" y="220.7">~1,600p</text><text class="ax2" text-anchor="end" x="892.8" y="238.7">Late Nov 2026</text></svg></div>
+<div class="fside"><div class="fk"><b>~£3.5bn</b><span>Market value (late Nov 2026), about 215m shares after the GDT fundraise</span></div>
+<div class="fk"><b>FTSE 250</b><span>Listed November 2015; joined the FTSE 250 in March 2016</span></div>
+<div class="fk"><b>−25%</b><span>From the 2026 high (2,134p) to about 1,600p in late November</span></div>
+<div class="fk"><b>31.5p</b><span>FY26 ordinary dividend, up 7.5%; policy pays out 40–50% of profit</span></div></div></div></div></div><div class="vleg"><span>Year-end points 2016–2025 are approximate, derived from year-end market value (companiesmarketcap, stockanalysis). IPO, highs and recent prices from interactive investor, TradingView, ADVFN. 2026 high date approximate.</span></div></div></div>
+ <div class="exp open"><button aria-expanded="true"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg> Explanation <small>what every item means</small></button><div class="eb nb"><h3>The story of the chart</h3>
+<ul>
+<li><b>Nov 2015</b> – IPO at 240p.</li>
+<li>2016–2021 – a long climb, reaching an all-time high of 2,260p in September 2021.</li>
+<li><b>End of 2022</b> – down to about 1,180p as tech shares fell across the market.</li>
+<li>2023–2025 – a slow recovery.</li>
+<li><b>2026</b> – a high of 2,134p during the year, then a fall to about 1,600p by late November.</li>
+</ul>
+<h3>The four facts on the right</h3>
+<ul>
+<li><b>About £3.5bn</b> – the market value (about £3.48bn on 27 November 2026): the share price times about 215 million shares. The number of shares went up after the GDT fundraise.</li>
+<li><b>FTSE 250</b> – listed in November 2015; joined the FTSE 250 in March 2016.</li>
+<li><b>−25%</b> – from the 2026 high of 2,134p to about 1,600p.</li>
+<li><b>31.5p</b> – the FY26 ordinary dividend, up 7.5%. Softcat's policy is to pay out 40–50% of profit as dividends.</li>
+</ul>
+<h3>Why the shares fell</h3>
+<p>Slide 20 explains the market's concerns: slower growth expected, margins and costs.</p>
+<div class="dside">
+<h3>From Dell's side</h3>
+<ul>
+<li>Dell's shares also fell from their 2026 high, on similar worries about memory costs and margins (Dell deck, <a class="xref" href="#t-32">topic 32</a>).</li>
+<li><b>Both shares fell for similar reasons</b>: worry about memory costs and margins.</li>
+</ul>
+</div>
+<div class="src">Year-end points 2016–2025 are approximate, derived from year-end market value. Recent prices vary slightly by source (about 1,567p to 1,643p in late November 2026).</div></div></div>
+</section><section class="topic" id="t-18">
+ <div class="tph"><span class="tnum">18</span><div><div class="tkick">In the CEO's own words · FY26 results, 14 Oct 2026</div><h2>In the CEO's own words</h2></div></div>
+ <div class="one"><div><span>In one line</span><p>The CEO's message is confidence: a record year, and more opportunity ahead.</p></div></div>
+ <div class="vcard"><div class="swipe">Swipe sideways to see it all <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="v-softcat"><div class="vwrap"><div class="vz qt2"><div class="qrow"><div class="qph2"><span class="pini">GC</span></div>
+<div><div class="qtx">The opportunity for Softcat is as exciting as ever.</div><div class="qwho">Graham Charlton<span>Chief Executive Officer, Softcat plc</span></div></div></div>
+<div class="qn"><div><b>£4.72bn</b><span>Gross invoiced income, up 30.5%</span></div><div><b>£616m</b><span>Gross profit, up 24.7%</span></div><div><b>£215m</b><span>Underlying operating profit, up 19.4%</span></div><div><b>93.6%</b><span>Cash conversion</span></div></div></div></div><div class="vleg"><span>Source: Softcat preliminary results for the year ended 31 July 2026 and analyst presentation.</span></div></div></div>
+ <div class="exp open"><button aria-expanded="true"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg> Explanation <small>what every item means</small></button><div class="eb nb"><h3>The quote</h3>
+<p>"The opportunity for Softcat is as exciting as ever." Graham Charlton said this when presenting record FY26 results.</p>
+<h3>Who Graham Charlton is</h3>
+<p>He has been CEO since 1 August 2023. Before that he was Chief Financial Officer from 2015 to 2023, so he knows the numbers in detail.</p>
+<h3>The four headline results</h3>
+<ul>
+<li>£4.72bn gross invoiced income, up 30.5%.</li>
+<li>£616m gross profit, up 24.7%.</li>
+<li>£215m underlying operating profit, up 19.4%.</li>
+<li><b>93.6% cash conversion</b> – the share of operating profit that turned into actual cash. Above 90% is strong.</li>
+</ul>
+<div class="dside">
+<h3>From Dell's side</h3>
+<ul>
+<li>The AI infrastructure demand behind Softcat's record year is the same demand behind Dell's record results.</li>
+<li><b>Dell's Q3 FY27</b>: revenue $54.9bn, up 103%, and an AI order backlog of $132.3bn. Both companies are riding the same AI wave.</li>
+</ul>
+</div>
+<div class="src">Source: Softcat preliminary results for the year ended 31 July 2026 and analyst presentation.</div></div></div>
+</section><section class="topic" id="t-19">
+ <div class="tph"><span class="tnum">19</span><div><div class="tkick">Who's who</div><h2>The leadership team, and where the role sits</h2></div></div>
+ <div class="one"><div><span>In one line</span><p>The role reports up through the Alliances team to the Chief Commercial Officer, who runs vendor alliances for the whole company.</p></div></div>
+ <div class="vcard"><div class="swipe">Swipe sideways to see it all <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="v-softcat"><div class="vwrap"><div class="vz "><div class="ppl"><h5>Leadership</h5><div class="pp4"><div class="pc"><div class="ph"><span class="pini">GC</span></div><div><b>Graham Charlton</b><i>Chief Executive Officer</i><span>CEO since 1 Aug 2023; CFO 2015–2023</span></div></div><div class="pc"><div class="ph"><span class="pini">KM</span></div><div><b>Katy Mecklenburgh</b><i>Chief Financial Officer</i><span>Joined the board in 2023</span></div></div><div class="pc"><div class="ph"><span class="pini">GW</span></div><div><b>Graeme Watt</b><i>Non-Executive Chair</i><span>Chair since Aug 2023; CEO 2018–2023</span></div></div><div class="pc"><div class="ph"><span class="pini">PK</span></div><div><b>Peter Kelly</b><i>Founder</i><span>Started Softcat in 1993</span></div></div></div>
+<h5>Where a Hybrid Platforms Alliance Manager sits</h5>
+<div class="org"><div class="ob"><b>Chief Commercial Officer</b>Richard Wyn Griffith: vendor alliances, cloud alliances and marketing; at Softcat since 2002</div><div class="oa">›</div><div class="ob"><b>Alliances team</b>"The architects of our vendor strategy"; led by an Alliances Director (David Francis)</div><div class="oa">›</div>
+<div class="ob"><b>Alliance Leads</b>One per technology area, e.g. Hybrid Platforms, Cyber Security</div><div class="oa">›</div>
+<div class="ob me"><b>Hybrid Platforms Alliance Manager</b>Owns the strategy for one or more vendors; business reviews, go-to-market plans, escalations</div></div>
+<div style="margin-top:calc(1.1 * var(--u));font-size:max(11.5px, calc(1 * var(--u)));color:var(--muted);letter-spacing:.12em;text-transform:uppercase;font-weight:700">Works closely with</div>
+<div class="wk"><span>Commercial Enablement</span><span>Sales teams and account managers</span><span>Chief Technologists (OCTO)</span><span>Professional and managed services</span><span>Vendor partner managers</span></div></div></div></div><div class="vleg"><span>Sources: Softcat board announcements (2022–23); Softcat succession news (2023, CCO role); Softcat news (Alliances Director quoted 2025); Softcat Hybrid Platforms Alliance Manager job advert (2026). Roles may change; check LinkedIn.</span></div></div></div>
+ <div class="exp open"><button aria-expanded="true"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg> Explanation <small>what every item means</small></button><div class="eb nb"><h3>The leadership</h3>
+<ul>
+<li><b>Graham Charlton</b> – Chief Executive Officer since 1 August 2023; CFO from 2015 to 2023.</li>
+<li><b>Katy Mecklenburgh</b> – Chief Financial Officer; joined the board in 2023.</li>
+<li><b>Graeme Watt</b> – Non-Executive Chair since August 2023; CEO from 2018 to 2023.</li>
+<li><b>Peter Kelly</b> – founder; started Softcat in 1993.</li>
+</ul>
+<h3>Where the role sits</h3>
+<ul>
+<li><b>Chief Commercial Officer</b> – Richard Wyn Griffith runs vendor alliances, cloud alliances and marketing. He has been at Softcat since 2002 and opened the London office.</li>
+<li><b>Alliances team</b> – "the architects of our vendor strategy", led by an Alliances Director (David Francis).</li>
+<li><b>Alliance Leads</b> – one for each technology area, for example Hybrid Platforms or Cyber Security.</li>
+<li><b>Hybrid Platforms Alliance Manager</b> – owns the strategy for one or more vendors: business reviews, go-to-market plans and escalations.</li>
+</ul>
+<h3>Who the role works with</h3>
+<p>Commercial Enablement, sales teams and account managers, the Chief Technologists (the Office of the CTO, OCTO), professional and managed services, and the vendors' own partner managers.</p>
+<h3>Terms worth knowing</h3>
+<ul>
+<li><b>Business review</b> – a regular meeting with a vendor to check results against the plan.</li>
+<li><b>Go-to-market plan</b> – the joint plan for how Softcat and the vendor will win customers.</li>
+<li><b>Escalation</b> – taking a problem to a more senior person to get it solved.</li>
+</ul>
+<div class="dside">
+<h3>From Dell's side</h3>
+<ul>
+<li>On Dell's side, Softcat's partner account managers are now Jessica James and Mia Brennan (per LinkedIn). Their predecessor, Jonathan Tebbs, won Softcat's own Partner Account Manager of the Year 2025 and has since moved on.</li>
+<li>Jessica James and Mia Brennan are likely the Dell people you would work with most.</li>
+</ul>
+</div>
+<div class="src">Sources: Softcat board announcements (2022–23); Softcat succession news (2023); Softcat news (2025); Softcat job advert (2026). Roles may change; check LinkedIn.</div></div></div>
+</section><section class="topic" id="t-20">
+ <div class="tph"><span class="tnum">20</span><div><div class="tkick">Why the share price fell after record results</div><h2>Record year, but investors worry about slower growth and costs</h2></div></div>
+ <div class="one"><div><span>In one line</span><p>Softcat had a record year, but investors worry that growth will slow and costs will rise.</p></div></div>
+ <div class="vcard"><div class="swipe">Swipe sideways to see it all <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="v-softcat"><div class="vwrap"><div class="vz "><div class="cc"><div>
+<div class="wr"><em>1</em><div><b>Slower growth ahead</b><span>FY27 guidance: high single-digit underlying operating profit growth, after 19.4% in FY26. Shares fell about 6% on results day.</span></div></div>
+<div class="wr"><em>2</em><div><b>Margins under pressure</b><span>Gross profit fell to 13.1% of gross invoiced income (−0.6 points) as the mix shifted towards hardware and large projects.</span></div></div>
+<div class="wr"><em>3</em><div><b>Costs rising faster</b><span>Underlying operating costs grew 27.7%, ahead of gross profit growth of 24.7%.</span></div></div>
+<div class="wr"><em>4</em><div><b>One-off boosts</b><span>Some FY26 orders were pulled forward because of memory-chip shortages, plus larger one-off projects.</span></div></div>
+<div class="wr"><em>5</em><div><b>End of the pure organic story</b><span>Some analysts note the GDT deal changes Softcat from a purely organic grower.</span></div></div>
+</div><div>
+<div class="big"><b>−25%</b><span>Share price from the 2026 high (2,134p) to about 1,600p in late November 2026</span></div>
+<div class="ans"><h5>Softcat's answer</h5>
+<div><b>Momentum.</b> "The opportunity for Softcat is as exciting as ever."</div>
+<div><b>GDT adds earnings.</b> Expected to raise earnings per share by high single to low double digits in its first full year.</div>
+<div><b>Strong cash.</b> 93.6% cash conversion; dividend up 7.5%.</div></div></div></div></div></div><div class="vleg"><span>Sources: Softcat FY26 results; Investing.com, Proactive, Yahoo Finance (14 Oct 2026); Proactive Investors (Sept 2026); ADVFN. Share-price figures approximate.</span></div></div></div>
+ <div class="exp open"><button aria-expanded="true"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg> Explanation <small>what every item means</small></button><div class="eb nb"><h3>The five concerns</h3>
+<ul>
+<li><b>Slower growth ahead</b> – FY27 guidance is high single-digit growth in underlying operating profit, after 19.4% in FY26. The shares fell about 6% on results day.</li>
+<li><b>Margins under pressure</b> – gross profit fell to 13.1% of GII (down 0.6 points) as the mix moved towards hardware and large projects, which carry lower margins.</li>
+<li><b>Costs rising faster</b> – underlying operating costs grew 27.7%, more than gross profit (24.7%).</li>
+<li><b>One-off boosts</b> – some FY26 orders came early because of memory-chip shortages, and there were larger one-off projects. These may not repeat.</li>
+<li><b>End of the pure organic story</b> – some analysts say the GDT deal turns Softcat from a company that grew on its own into one that also buys growth.</li>
+</ul>
+<h3>The share price</h3>
+<p>About 25% down from the 2026 high of 2,134p, to about 1,600p in late November 2026.</p>
+<h3>Softcat's answer</h3>
+<ul>
+<li><b>Momentum</b> – "The opportunity for Softcat is as exciting as ever."</li>
+<li><b>GDT adds earnings</b> – expected to raise earnings per share by a high single-digit to low double-digit percentage in its first full year.</li>
+<li><b>Strong cash</b> – 93.6% cash conversion and a dividend up 7.5%.</li>
+</ul>
+<h3>What happened next</h3>
+<p>The first-quarter update on 12 November showed strong growth and the shares rose that day (<a class="xref" href="#t-29">topic 29</a>).</p>
+<div class="dside">
+<h3>From Dell's side</h3>
+<ul>
+<li><b>Memory shortages cut both ways</b>: suppliers like Dell give top partners priority, but higher memory costs squeeze margins.</li>
+<li><b>Memory shortages</b>: top partners like Softcat may get stock first, but prices rise and margins get squeezed.</li>
+</ul>
+</div>
+<div class="src">Sources: Softcat FY26 results; Investing.com, Proactive, Yahoo Finance (14 Oct 2026); ADVFN. Share-price figures approximate.</div></div></div>
+</section><section class="topic" id="t-21">
+ <div class="tph"><span class="tnum">21</span><div><div class="tkick">Risks · in Softcat's own words</div><h2>What could go wrong: Softcat's own list of principal risks</h2></div></div>
+ <div class="one"><div><span>In one line</span><p>Softcat lists eleven main risks; for an alliance manager, the key one is keeping good terms with vendors.</p></div></div>
+ <div class="vcard"><div class="swipe">Swipe sideways to see it all <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="v-softcat"><div class="vwrap"><div class="vz "><div class="cg"><div><div class="box"><h5>Where the business is concentrated</h5><ul class="ls">
+<li><b>One customer = about a quarter of revenue:</b> £502m of FY26 revenue (FY25: £327m). Softcat does not name it. It is mostly hardware, so its share of gross profit is far smaller (my estimate: under a tenth).</li>
+<li><b>Vendors:</b> no share by vendor is published. Software is about 55% of gross invoiced income and Microsoft is a key vendor (Vendor of the Year 2025); rival Bytes is thought to earn about half its gross profit from Microsoft.</li>
+<li><b>Geography:</b> almost all UK; the US business had £232m revenue in FY26, before GDT.</li>
+<li><b>Spread:</b> 400+ vendors and 10.5k customers; Softcat calls its customer base well diversified.</li></ul></div>
+<div class="mine"><b>For the role:</b> "losing competitive supplier terms" is the risk an alliance manager works against every day. Rebates are an important but minority part of operating profit.</div></div>
+<div class="box"><h5>Principal risks · change since 2025</h5><div class="rr"><small>Business strategy</small></div><div class="rr">Failure to respond to market changes<span class="pill p-r">Rising</span></div><div class="rr">Expansion abroad, acquisitions and integration<span class="pill p-r">New</span></div><div class="rr"><small>Operational</small></div><div class="rr">Customer dissatisfaction<span class="pill p-r">Rising</span></div><div class="rr">Cyber security and business interruption<span class="pill p-r">Rising</span></div><div class="rr"><small>Financial</small></div><div class="rr">Macro-economy: inflation, rates, currency<span class="pill p-n">Stable</span></div><div class="rr">Working capital and customer credit<span class="pill p-n">Stable</span></div><div class="rr hl">Losing competitive supplier terms<span class="pill p-n">Stable</span></div><div class="rr"><small>People and compliance</small></div><div class="rr">Loss of culture<span class="pill p-n">Stable</span></div><div class="rr">Talent, capability and leadership<span class="pill p-n">Stable</span></div><div class="rr">Regulation and new laws<span class="pill p-n">Stable</span></div></div></div></div></div><div class="vleg"><span>Sources: Softcat Annual Report 2026 (principal risks pp. 60–62; notes on revenue and customer concentration); The Register (2 Jul 2025) on Bytes and Microsoft. Revenue here is IFRS revenue, not gross invoiced income.</span></div></div></div>
+ <div class="exp open"><button aria-expanded="true"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg> Explanation <small>what every item means</small></button><div class="eb nb"><h3>Where the business is concentrated</h3>
+<ul>
+<li><b>One customer is about a quarter of revenue</b> – £502m of FY26 revenue (FY25: £327m). Softcat does not name this customer. Note: this is IFRS revenue, not GII. The sales are mostly hardware with thin margins, so this customer brings much less of the gross profit. My estimate: under a tenth (about 8%), not a quarter.</li>
+<li><b>Vendors</b> – Softcat does not publish each vendor's share. Software is about 55% of GII and Microsoft is a key vendor (Softcat's Vendor of the Year 2025). For comparison, rival Bytes is thought to earn about half its gross profit from Microsoft.</li>
+<li><b>Geography</b> – almost all UK. The US business had £232m of revenue in FY26, before GDT.</li>
+<li><b>Spread</b> – 400+ vendors and 10.5k customers. Softcat calls its customer base well diversified.</li>
+</ul>
+<h3>The principal risks</h3>
+<ul>
+<li><b>Rising</b>: failure to respond to market changes; customer dissatisfaction; cyber security and business interruption.</li>
+<li><b>New</b>: expansion abroad, acquisitions and integration (because of GDT).</li>
+<li><b>Stable</b>: the macro-economy (inflation, interest rates, currency); working capital and customer credit; losing competitive supplier terms; loss of culture; talent, capability and leadership; regulation and new laws.</li>
+</ul>
+<h3>Why the highlighted risk matters</h3>
+<p>"Losing competitive supplier terms" means vendors could cut the discounts, rebates or partner status they give Softcat. An alliance manager works against this risk every day. Softcat says rebates are an important but minority part of operating profit.</p>
+<div class="dside">
+<h3>From Dell's side</h3>
+<ul>
+<li>"Losing competitive supplier terms" is the risk this role manages for Dell: keeping Titanium Black, rebates and deal registration working.</li>
+<li><b>The role protects these terms for Dell</b>: the Titanium Black tier, rebates, marketing funds and deal registration.</li>
+</ul>
+</div>
+<div class="src">Sources: Softcat Annual Report 2026 (principal risks, pages 60–62; notes on revenue and customer concentration); The Register (2 July 2025) on Bytes.</div></div></div>
+</section><section class="topic" id="t-22">
+ <div class="tph"><span class="tnum">22</span><div><div class="tkick">The big topic · General Datatech (GDT)</div><h2>Softcat's biggest deal ever takes it into the United States</h2></div></div>
+ <div class="one"><div><span>In one line</span><p>GDT is Softcat's biggest deal ever and takes it into the United States.</p></div></div>
+ <div class="vcard"><div class="swipe">Swipe sideways to see it all <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="v-softcat"><div class="vwrap"><div class="vz "><div class="gd"><div><div class="kv">
+<div><b>$1.05bn</b><span>Enterprise value (about £785m), agreed 17 Sept 2026</span></div>
+<div><b>£354m</b><span>New shares sold to help pay for it (about 9.5% more shares), plus new debt</span></div>
+<div><b>$240m</b><span>GDT gross profit forecast for 2026; about $80m adjusted EBITDA</span></div>
+<div><b>Q1 2027</b><span>Expected completion, subject to regulatory approvals</span></div></div>
+<div class="mine"><b>Why it matters for the role:</b> GDT is strong in data centre and networking, so Hybrid Platforms vendors now span the UK, Ireland and the US.</div></div>
+<div class="why"><h5>What GDT is</h5>
+<div><em>1</em><span><b>US solutions provider</b> based in Dallas, Texas, serving upper mid-market and enterprise customers.</span></div>
+<div><em>2</em><span><b>Data centre and networking</b> skills that complement Softcat's procurement and lifecycle strength.</span></div>
+<div><em>3</em><span><b>Operations centre in Bangalore</b>, India, to be expanded for 24/7 support.</span></div>
+<div><em>4</em><span><b>Keeps its name and leaders</b>, including CEO Shawn O'Grady, as a Softcat subsidiary.</span></div>
+<div><em>5</em><span><b>A long search:</b> Softcat screened about 100 targets over five to six years.</span></div></div></div></div></div><div class="vleg"><span>Sources: Softcat RNS (17 Sept 2026); AJ Bell / Alliance News; Slaughter and May; Quartr; CRN; Channel Dive; Pulse 2.0; ITPro.</span></div></div></div>
+ <div class="exp open"><button aria-expanded="true"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg> Explanation <small>what every item means</small></button><div class="eb nb"><h3>The deal in numbers</h3>
+<ul>
+<li><b>$1.05bn</b> – enterprise value, about £785m, agreed on 17 September 2026. Enterprise value is the price for the whole business, including its debt.</li>
+<li><b>£354m</b> – raised by selling new shares (about 9.5% more shares), plus new borrowing.</li>
+<li><b>$240m</b> – GDT's forecast gross profit for 2026, with about $80m adjusted EBITDA (profit before interest, tax, depreciation and amortisation).</li>
+<li><b>Q1 2027</b> – expected completion, once regulators approve.</li>
+</ul>
+<h3>What GDT is</h3>
+<ul>
+<li>A US solutions provider based in Dallas, Texas, serving upper mid-market and enterprise customers.</li>
+<li>Strong in data centre and networking, which complements Softcat's strength in buying and lifecycle services.</li>
+<li>Runs an operations centre in Bangalore, India, which will grow to give 24/7 support.</li>
+<li>Keeps its own name and leaders, including CEO Shawn O'Grady, as a Softcat subsidiary.</li>
+<li><b>A long search</b>: Softcat looked at about 100 possible targets over five to six years before choosing GDT.</li>
+</ul>
+<h3>Why it matters for the role</h3>
+<p>Data centre is the heart of Hybrid Platforms. After GDT, the same vendors work with Softcat in the UK, Ireland and the US, so alliance plans can become transatlantic.</p>
+<div class="dside">
+<h3>From Dell's side</h3>
+<ul>
+<li>GDT's named deep partners are Cisco, NetApp and NVIDIA; Dell is not named. A good question to ask: will Dell grow inside GDT?</li>
+<li>Do not claim Dell will grow inside GDT. Ask how Softcat sees Dell's place in the US plan.</li>
+</ul>
+</div>
+<div class="src">Sources: Softcat RNS (17 Sept 2026); AJ Bell / Alliance News; Slaughter and May; CRN; Channel Dive; Pulse 2.0; ITPro.</div></div></div>
+</section><section class="topic" id="t-23">
+ <div class="tph"><span class="tnum">23</span><div><div class="tkick">Acquisitions · Oakland (2025)</div><h2>Oakland: Softcat's first acquisition, bought for data and AI skills</h2></div></div>
+ <div class="one"><div><span>In one line</span><p>Oakland was a small deal with a big meaning: Softcat started buying skills instead of only building them.</p></div></div>
+ <div class="vcard"><div class="swipe">Swipe sideways to see it all <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="v-softcat"><div class="vwrap"><div class="vz "><div class="gd"><div><div class="kv">
+<div><b>£8m</b><span>Initial cash payment, plus performance-based payments over three years</span></div>
+<div><b>7 Apr 2025</b><span>Announced; the first acquisition in Softcat's 32-year history</span></div>
+<div><b>~£10m</b><span>Oakland revenue in the 12 months to Dec 2024</span></div>
+<div><b>60–70</b><span>Staff at the time of the deal (reports differ)</span></div></div>
+<div class="mine"><b>Why it matters for the role:</b> AI projects need data that is ready, and the infrastructure under it. Oakland brings the data side; Hybrid Platforms brings the platforms.</div></div>
+<div class="why"><h5>What Oakland is</h5>
+<div><em>1</em><span><b>Data and AI consultancy</b> based in Leeds: data strategy, governance, engineering, analytics and AI.</span></div>
+<div><em>2</em><span><b>Already a Softcat partner</b>, chosen for its cultural fit as much as its skills.</span></div>
+<div><em>3</em><span><b>Works with AWS, Google and Microsoft</b> on data platforms.</span></div>
+<div><em>4</em><span><b>Runs on its own at first</b> under its leaders, including CEO Richard Corderoy, selling with Softcat's sales teams.</span></div>
+<div><em>5</em><span><b>The first step away from purely organic growth</b>, followed by the much bigger GDT deal in 2026.</span></div></div></div></div></div><div class="vleg"><span>Sources: Softcat RNS and news (7 Apr 2025); AJ Bell / Alliance News; Slaughter and May; ChannelWeb; IT Europa; Consultancy.uk; Computer Weekly (2025).</span></div></div></div>
+ <div class="exp open"><button aria-expanded="true"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg> Explanation <small>what every item means</small></button><div class="eb nb"><h3>The deal in numbers</h3>
+<ul>
+<li><b>£8m</b> – the first cash payment, with more to come over three years if Oakland performs well (an "earn-out").</li>
+<li><b>7 April 2025</b> – announced; the first acquisition in Softcat's 32-year history.</li>
+<li><b>About £10m</b> – Oakland's revenue in the 12 months to December 2024.</li>
+<li>60–70 staff – reports differ on the exact number.</li>
+</ul>
+<h3>What Oakland is</h3>
+<ul>
+<li><b>A data and AI consultancy based in Leeds</b>: data strategy, governance, engineering, analytics and AI.</li>
+<li>Already a Softcat partner before the deal; the CEO stressed cultural fit as much as skills.</li>
+<li>Works with AWS, Google and Microsoft on data platforms.</li>
+<li>Runs on its own at first under its own leaders, including CEO Richard Corderoy, selling alongside Softcat's sales teams.</li>
+<li>The first step away from purely organic growth, followed by the far bigger GDT deal in 2026.</li>
+</ul>
+<h3>Why it matters for the role</h3>
+<p>AI projects need two things: data that is ready to use, and the infrastructure underneath. Oakland brings the data side; Hybrid Platforms brings the platforms. Graham Charlton has said customers know they must adopt AI, and Softcat helps them get their data ready.</p>
+<div class="dside">
+<h3>From Dell's side</h3>
+<ul>
+<li>Oakland gets customers' data ready for AI; Dell AI Factory provides the infrastructure. Both can meet in the same AI project.</li>
+<li>Oakland prepares data; Dell AI Factory runs the AI. One project can need both.</li>
+</ul>
+</div>
+<div class="src">Sources: Softcat RNS and news (7 Apr 2025); AJ Bell / Alliance News; Slaughter and May; ChannelWeb; IT Europa; Consultancy.uk; Computer Weekly (2025).</div></div></div>
+</section><section class="topic" id="t-24">
+ <div class="tph"><span class="tnum">24</span><div><div class="tkick">Who Softcat builds with</div><h2>Top-partner awards across the vendor landscape</h2></div></div>
+ <div class="one"><div><span>In one line</span><p>Softcat wins top-partner awards across the whole vendor landscape, not just from one or two vendors.</p></div></div>
+ <div class="vcard"><div class="swipe">Swipe sideways to see it all <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="v-softcat"><div class="vwrap"><div class="vz "><div class="aw"><div class="awc"><div class="lgw"><img alt="Microsoft" src="assets/img/s/5a762760c5.webp"/></div><span><strong>Vendor of the Year</strong> at Softcat's own Partner Forum 2025</span><span class="ar2">2025</span></div><div class="awc"><div class="lgw"><img alt="HPE" src="assets/img/s/c907873c20.webp"/></div><span><strong>Global AI Partner of the Year</strong> and UKIMEA Solution Provider of the Year</span><span class="ar2">2026</span></div><div class="awc"><div class="lgw"><img alt="NetApp" src="assets/img/s/849d97053d.webp"/></div><span><strong>AI Partner of the Year</strong>, EMEA and LATAM</span><span class="ar2">FY26</span></div><div class="awc"><div class="lgw"><img alt="Rubrik" src="assets/img/s/91f65cfd3d.webp"/></div><span><strong>EMEA Channel Partner of the Year</strong></span><span class="ar2">2026</span></div><div class="awc"><div class="lgw"><img alt="Sophos" src="assets/img/s/fc7758ca44.webp"/></div><span><strong>UK&amp;I Partner of the Year</strong>, plus Titanium status</span><span class="ar2">2026</span></div><div class="awc"><div class="lgw"><img alt="CrowdStrike" src="assets/img/s/0c4664fc50.webp"/></div><span><strong>Europe Partner of the Year</strong></span><span class="ar2">May 2026</span></div><div class="awc"><div class="lgw"><img alt="Check Point" src="assets/img/s/f8d410febb.webp"/></div><span><strong>UK Partner of the Year</strong> and two more awards</span><span class="ar2">Mar 2026</span></div><div class="awc"><div class="lgw"><img alt="Arctic Wolf" src="assets/img/s/cfd8913b25.webp"/></div><span><strong>UK&amp;I Partner of the Year</strong></span><span class="ar2">2026</span></div><div class="awc"><div class="lgw"><img alt="Snowflake" src="assets/img/s/bd48808db0.webp"/></div><span><strong>EMEA Resale Partner of the Year</strong></span><span class="ar2">2026</span></div><div class="awc"><div class="lgw"><img alt="Fortinet" src="assets/img/s/5285f4ccb3.webp"/></div><span><strong>Partner of the Year</strong>; 88% growth with Fortinet</span><span class="ar2">2025</span></div></div>
+<div style="margin-top:calc(1.3 * var(--u));font-size:max(11.5px, calc(1.08 * var(--u)));color:var(--body);line-height:1.45;background:#fff;border-left:calc(.3 * var(--u)) solid var(--amber);padding:calc(.8 * var(--u)) calc(1.2 * var(--u));border-radius:calc(.3 * var(--u))">Awards matter for an alliance role: they show which vendors Softcat is growing fastest with, and they bring better programme terms, funding and access to vendor teams.</div></div></div><div class="vleg"><span>Sources: Softcat news pages (2025–26 partner awards); Softcat Partner Forum 2025. Dell awards are in the Dell lens below.</span></div></div></div>
+ <div class="exp open"><button aria-expanded="true"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg> Explanation <small>what every item means</small></button><div class="eb nb"><h3>The awards</h3>
+<ul>
+<li><b>Microsoft</b> – Vendor of the Year at Softcat's own Partner Forum 2025. This award goes the other way: Softcat chose Microsoft as its best vendor.</li>
+<li><b>HPE</b> – Global AI Partner of the Year and UKIMEA Solution Provider of the Year (2026).</li>
+<li><b>NetApp</b> – AI Partner of the Year, EMEA and LATAM (FY26).</li>
+<li><b>Rubrik</b> – EMEA Channel Partner of the Year (2026).</li>
+<li><b>Sophos</b> – UK&amp;I Partner of the Year, plus Titanium status, Sophos's highest partner level (2026).</li>
+<li><b>CrowdStrike</b> – Europe Partner of the Year (May 2026).</li>
+<li><b>Check Point</b> – UK Partner of the Year and two more awards (March 2026).</li>
+<li><b>Arctic Wolf</b> – UK&amp;I Partner of the Year (2026).</li>
+<li><b>Snowflake</b> – EMEA Resale Partner of the Year (2026).</li>
+<li><b>Fortinet</b> – Partner of the Year, with 88% growth with Fortinet (2025).</li>
+</ul>
+<h3>Why awards matter for an alliance role</h3>
+<ul>
+<li>They show which vendors Softcat is growing fastest with.</li>
+<li>They usually come with better programme terms, more marketing funds and closer access to the vendor's teams.</li>
+<li>Three of them (HPE, NetApp, Rubrik) are Hybrid Platforms vendors, and two are about AI.</li>
+</ul>
+<h3>Abbreviations</h3>
+<p>EMEA – Europe, Middle East and Africa. UK&amp;I – UK and Ireland. UKIMEA – UK, Ireland, Middle East and Africa. LATAM – Latin America.</p>
+<div class="dside">
+<h3>From Dell's side</h3>
+<ul>
+<li><b>Dell awards for Softcat</b>: UK Best Performing Partner and EMEA Partner of the Year (FY25); EMEA Workspace Partner of the Year (2026); Small Business Partner of the Year (FY26).</li>
+<li><b>Dell awards for Softcat</b>: UK Best Performing Partner and EMEA Partner of the Year (FY25); EMEA Workspace Partner of the Year (2026); Small Business Partner of the Year (FY26).</li>
+<li>Dell has not won Softcat's own Vendor of the Year (HP Inc. at the first forum, Microsoft in 2025). Helping Dell win it is a fair long-term aim.</li>
+</ul>
+</div>
+<div class="src">Sources: Softcat news pages (2025–26 partner awards); Softcat Partner Forum 2025. Dell awards for Softcat are in the Dell lens on this topic.</div></div></div>
+</section><section class="topic" id="t-25">
+ <div class="tph"><span class="tnum">25</span><div><div class="tkick">Alliances · how vendors pay partners</div><h2>Rebates and programmes: small in profit, central to the job</h2></div></div>
+ <div class="one"><div><span>In one line</span><p>Vendor money is a small share of profit, but protecting it is the core of an alliance manager's job.</p></div></div>
+ <div class="vcard"><div class="swipe">Swipe sideways to see it all <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="v-softcat"><div class="vwrap"><div class="vz "><div class="c3"><div class="box"><h5>What vendors and distributors pay</h5><ul class="ls">
+<li><b>Volume rebates</b> for reaching sales levels, booked against cost of sales</li>
+<li><b>Training income</b> and vendor-funded training</li>
+<li><b>Introduction fees:</b> one vendor pays a fee for each enterprise agreement</li>
+<li><b>Early-payment discounts</b> from distributors</li></ul>
+<div class="mn" style="grid-template-columns:1fr"><div><b>£28.1m</b><span>Accrued income at year end, mostly rebates earned but not yet received (FY25: £17.6m)</span></div></div></div>
+<div class="box"><h5>UK's biggest distributors · 2025</h5>
+<div class="rkx"><em>1</em>TD SYNNEX</div><div class="rkx"><em>2</em>Westcoast</div><div class="rkx"><em>3</em>Ingram Micro</div><div class="rkx"><em>4</em>Exertis</div>
+<div style="margin-top:calc(.7 * var(--u));font-size:max(11.5px, calc(.98 * var(--u)));color:var(--body);line-height:1.4">Softcat buys through distributors as well as direct. TD SYNNEX describes a seven-year partnership with Softcat.</div></div>
+<div class="box"><h5>Programme changes to watch</h5><ul class="ls">
+<li><b>Microsoft</b> cut enterprise agreement incentives from Jan 2025 and pushed partners to its CSP programme; Charlton backed the CSP changes</li>
+<li><b>Broadcom (VMware)</b> moved to an invite-only programme in 2024; Softcat is a Pinnacle Partner in EMEA</li>
+<li>Softcat trains sales and operations teams as vendor programmes change</li></ul></div></div>
+<div class="mine" style="margin-top:calc(1.1 * var(--u))"><b>For the role:</b> the alliance manager protects these terms with each vendor: partner tier, certifications, joint plans and funding.</div></div></div><div class="vleg"><span>Sources: Softcat Annual Report 2026 (notes 1.6–1.15, supplier terms risk); IT Channel Oxygen Must-Know Distributors 2025 and interviews (May 2025); TD SYNNEX news; The Register; Softcat VMware blog. Rebate amounts are not disclosed separately.</span></div></div></div>
+ <div class="exp open"><button aria-expanded="true"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg> Explanation <small>what every item means</small></button><div class="eb nb"><h3>What vendors and distributors pay</h3>
+<ul>
+<li><b>Volume rebates</b> – money back for reaching sales levels. Softcat books it as a reduction in the cost of what it sold.</li>
+<li>Training income and vendor-funded training.</li>
+<li><b>Introduction fees</b> – one vendor pays Softcat a fee for each enterprise agreement it arranges.</li>
+<li><b>Early-payment discounts</b> – distributors give a discount when Softcat pays quickly.</li>
+<li><b>£28.1m</b> – accrued income at year end, mostly rebates earned but not yet received (FY25: £17.6m). Softcat does not publish total rebate income separately.</li>
+</ul>
+<h3>The UK's biggest distributors (2025)</h3>
+<p>TD SYNNEX, Westcoast, Ingram Micro and Exertis. A distributor buys in bulk from vendors, holds stock and offers credit to resellers. Softcat buys through distributors as well as direct. TD SYNNEX describes a seven-year partnership with Softcat.</p>
+<h3>Programme changes to watch</h3>
+<ul>
+<li><b>Microsoft</b> – cut enterprise agreement incentives from January 2025 and pushed partners towards its Cloud Solution Provider (CSP) programme. Graham Charlton publicly backed the CSP changes.</li>
+<li><b>Broadcom (VMware)</b> – after buying VMware, Broadcom moved to an invite-only partner programme in 2024. Softcat is a Pinnacle Partner (the top level) in EMEA.</li>
+<li>Softcat trains its sales and operations teams as vendor programmes change.</li>
+</ul>
+<h3>For the role</h3>
+<p>The alliance manager protects these terms with each vendor: partner tier, certifications, joint plans and funding.</p>
+<div class="dside">
+<h3>From Dell's side</h3>
+<ul>
+<li>Dell's 2026 programme brought back storage swap rebates and Titanium incentives: money this role must make sure Softcat earns.</li>
+<li><b>Dell's 2026 changes</b>: storage swap rebates are back, Titanium incentives return, and the VxRail Transition Program continues. Make sure Softcat claims every payment it earns.</li>
+</ul>
+</div>
+<div class="src">Sources: Softcat Annual Report 2026 (notes on rebates; supplier terms risk); IT Channel Oxygen Must-Know Distributors 2025 and interviews (May 2025); TD SYNNEX news; The Register; Softcat VMware blog.</div></div></div>
+</section><section class="topic" id="t-26">
+ <div class="tph"><span class="tnum">26</span><div><div class="tkick">People and culture</div><h2>Nine in ten employees are engaged, and the score is still rising</h2></div></div>
+ <div class="one"><div><span>In one line</span><p>Nine in ten employees are engaged, and Softcat is one of the UK's top-rated large employers.</p></div></div>
+ <div class="vcard"><div class="swipe">Swipe sideways to see it all <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="v-softcat"><div class="vwrap"><div class="vz "><div class="hk">
+<div class="fk"><b>91%</b><span>Employee engagement score, FY26</span><em>FY25: 88%</em></div>
+<div class="fk"><b>56</b><span>Employee net promoter score, FY26</span><em>FY25: 55</em></div>
+<div class="fk"><b>3,036</b><span>People at 31 July 2026</span><em>Average headcount up 10.8%</em></div>
+<div class="fk"><b>38%</b><span>Women in the workforce, FY26</span><em>Board: joint 3rd in FTSE Women Leaders Review 2026</em></div></div>
+<div class="hr2"><div class="box"><h5>Great Place to Work UK 2026 · Super Large category</h5><div class="rkx"><em>1</em>Hilton<small></small></div><div class="rkx"><em>2</em>Aviva<small></small></div><div class="rkx"><em>3</em>Kids Planet<small></small></div><div class="rkx me"><em>4</em>Softcat<small>also 5th in 2024</small></div><div class="rkx"><em>5</em>Baringa<small></small></div>
+<div style="margin-top:calc(.6 * var(--u));font-size:max(11.5px, calc(.98 * var(--u)));color:var(--body);line-height:1.4"><b style="color:var(--ink)">88%</b> of employees say it is a great place to work. Certified in the UK, Ireland and the USA.</div></div>
+<div class="box"><h5>Other signals</h5><ul class="ls">
+<li><b>6th</b> on LinkedIn Top Companies UK 2026</li>
+<li><b>Top 20</b> in Glassdoor Best Places to Work 2026 (UK, large employers)</li>
+<li><b>Free shares for everyone:</b> a one-off award of 415,700 shares to eligible staff, marking ten years on the stock market</li>
+<li><b>Listening:</b> an all-employee survey every year and a management survey every quarter</li>
+<li><b>Staff costs:</b> wages and salaries up 16.0% in FY26, including higher employer National Insurance</li></ul></div></div></div></div><div class="vleg"><span>Sources: Softcat Annual Report 2026 and FY26 results; Softcat RNS on the free share award (2026); Great Place to Work UK Best Workplaces 2026 and 2024; LinkedIn Top Companies UK 2026; Glassdoor Best Places to Work 2026.</span></div></div></div>
+ <div class="exp open"><button aria-expanded="true"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg> Explanation <small>what every item means</small></button><div class="eb nb"><h3>The four headline numbers</h3>
+<ul>
+<li><b>91%</b> – employee engagement score in FY26, up from 88%. It measures how committed and positive staff feel.</li>
+<li><b>56</b> – employee net promoter score, up from 55. It asks staff how likely they are to recommend Softcat as a place to work; anything above zero is positive and 56 is high.</li>
+<li><b>3,036 people</b> – at 31 July 2026; average headcount up 10.8%.</li>
+<li><b>38%</b> – women in the workforce in FY26. The board ranked joint 3rd in the FTSE Women Leaders Review 2026.</li>
+</ul>
+<h3>Great Place to Work UK 2026 (Super Large category)</h3>
+<p>1 Hilton, 2 Aviva, 3 Kids Planet, 4 Softcat, 5 Baringa. Softcat was 5th in 2024. 88% of employees say it is a great place to work, and it is certified in the UK, Ireland and the USA.</p>
+<h3>Other signals</h3>
+<ul>
+<li>6th on LinkedIn Top Companies UK 2026.</li>
+<li>Top 20 in Glassdoor Best Places to Work 2026 (UK, large employers).</li>
+<li><b>Free shares for everyone</b> – a one-off award of 415,700 shares to eligible staff, marking ten years on the stock market.</li>
+<li><b>Listening</b> – an all-employee survey every year and a management survey every quarter.</li>
+<li><b>Staff costs</b> – wages and salaries up 16.0% in FY26, including higher employer National Insurance.</li>
+</ul>
+<h3>Why it matters</h3>
+<p>Softcat sees its culture as its main advantage (<a class="xref" href="#t-13">topic 13</a>). Vendors and customers notice it too.</p>
+<div class="dside">
+<h3>From Dell's side</h3>
+<ul>
+<li>Dell certifications held by Softcat staff count towards its Titanium Black tier, so training sellers matters for Dell too.</li>
+<li>Dell's tier depends partly on how many Softcat staff hold Dell certifications. Training sellers keeps the tier safe.</li>
+</ul>
+</div>
+<div class="src">Sources: Softcat Annual Report 2026 and FY26 results; Softcat RNS on the free share award; Great Place to Work UK 2026 and 2024; LinkedIn Top Companies UK 2026; Glassdoor Best Places to Work 2026.</div></div></div>
+</section><section class="topic" id="t-29">
+ <div class="tph"><span class="tnum">29</span><div><div class="tkick">Latest news · November 2026</div><h2>A strong start to FY27, and GDT on track</h2></div></div>
+ <div class="one"><div><span>In one line</span><p>FY27 has started strongly, and the GDT deal is on track.</p></div></div>
+ <div class="vcard"><div class="swipe">Swipe sideways to see it all <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="v-softcat"><div class="vwrap"><div class="vz "><div class="nw"><div class="box"><h5>What happened</h5>
+<div class="ni"><em>12 Nov</em><div><b>Q1 FY27 trading update:</b> strong double-digit growth in gross profit and underlying operating profit in the three months to 31 October, across all technology areas and customer groups. FY27 guidance unchanged. Shares rose about 3% that day.</div></div>
+<div class="ni"><em>12 Nov</em><div><b>Partner Forum 2026</b> at CodeNode, London: 340+ vendors, distributors and partners. Chief Commercial Officer Rich Wyn Griffith spoke on closer partnerships as AI changes the market.</div></div>
+<div class="ni"><em>Nov</em><div><b>GDT:</b> "good progress" towards completion, still expected by the end of Q1 2027.</div></div>
+<div class="ni"><em>Nov</em><div><b>LogicMonitor</b> named Softcat its EMEA Partner of the Year 2026.</div></div>
+<div class="ni"><em>10 Nov</em><div><b>JPMorgan Asset Management</b> went above 5% of Softcat's voting rights.</div></div></div>
+<div class="fside"><div class="fk"><b>~1,600p</b><span>Share price, late Nov 2026 (sources show 1,567p to 1,643p); about 25% below the 2026 high</span></div>
+<div class="box"><h5>Coming up</h5>
+<div class="ni"><em>15 Dec 2026</em><div><b>Annual general meeting</b>, Marlow</div></div>
+<div class="ni"><em>21 Dec 2026</em><div><b>Final dividend</b> of 21.6p paid</div></div>
+<div class="ni"><em>By end Q1 2027</em><div><b>GDT deal</b> expected to complete</div></div></div>
+</div></div></div></div><div class="vleg"><span>Sources: Softcat Q1 FY27 trading update via Sharecast, Alliance News, Halifax (12 Nov 2026); Partner Forum brief (Public Technologies, 16 Nov 2026); Softcat news; RNS holdings (11–12 Nov 2026); Softcat annual report notice (27 Oct 2026); lse.co.uk, TradingView (late Nov 2026).</span></div></div></div>
+ <div class="exp open"><button aria-expanded="true"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg> Explanation <small>what every item means</small></button><div class="eb nb"><h3>What happened</h3>
+<ul>
+<li><b>12 Nov</b> – Q1 FY27 trading update: strong double-digit growth in gross profit and underlying operating profit in the three months to 31 October, across all technology areas and customer groups. FY27 guidance is unchanged. The shares rose about 3% that day.</li>
+<li><b>12 Nov</b> – Partner Forum 2026 at CodeNode, London, with more than 340 vendors, distributors and partners. Chief Commercial Officer Rich Wyn Griffith spoke about closer partnerships as AI changes the market.</li>
+<li><b>November</b> – GDT is making "good progress" towards completion, still expected by the end of Q1 2027.</li>
+<li><b>November</b> – LogicMonitor named Softcat its EMEA Partner of the Year 2026.</li>
+<li><b>10 Nov</b> – JPMorgan Asset Management went above 5% of Softcat's voting rights, which means it became a major shareholder.</li>
+</ul>
+<h3>Share price</h3>
+<p>About 1,600p in late November 2026 (sources show 1,567p to 1,643p), about 25% below the 2026 high.</p>
+<h3>Coming up</h3>
+<ul>
+<li><b>15 Dec 2026</b> – annual general meeting in Marlow.</li>
+<li><b>21 Dec 2026</b> – final dividend of 21.6p paid.</li>
+<li><b>By the end of Q1 2027</b> – the GDT deal is expected to complete.</li>
+</ul>
+<div class="dside">
+<h3>From Dell's side</h3>
+<ul>
+<li><b>Dell's Q3 FY27 (24 Nov)</b>: record revenue $54.9bn (+103%); storage $4.9bn (+24%), the part of Dell this role sells most.</li>
+<li><b>Dell Q3 FY27 (reported 24 Nov 2026)</b>: revenue $54.9bn (+103%); servers and networking $37.0bn; storage $4.9bn (+24%); 7,500+ AI Factory customers; full-year forecast raised to $202bn.</li>
+</ul>
+</div>
+<div class="src">Sources: Softcat Q1 FY27 update via Sharecast, Alliance News and Halifax (12 Nov 2026); Partner Forum brief (Public Technologies, 16 Nov 2026, an automated summary, so worth checking on softcat.com); RNS holdings notices; lse.co.uk and TradingView.</div></div></div>
+</section><section class="topic" id="t-30">
+ <div class="tph"><span class="tnum">30</span><div><div class="tkick">Useful background</div><h2>Offices, dates and culture</h2></div></div>
+ <div class="one"><div><span>In one line</span><p>Ten offices in the UK and Ireland, a financial year ending on 31 July, and a culture that puts employees first.</p></div></div>
+ <div class="vcard"><div class="swipe">Swipe sideways to see it all <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div><div class="v-softcat"><div class="vwrap"><div class="vz "><div class="bg3"><div class="bc"><h5>Where Softcat works</h5>
+<div class="bi"><b>UK and Ireland offices</b><div class="offs"><span class="hq">Marlow (HQ)</span><span>London</span><span class="me">Birmingham</span><span>Manchester</span><span>Leeds</span><span>Bristol</span><span>Newcastle</span><span>South Coast</span><span>Glasgow</span><span>Dublin</span></div></div>
+<div class="bi"><b>International</b><span>Offices in the USA and Singapore; GDT adds Dallas and Bangalore</span></div>
+<div class="bi"><b>New HQ by summer 2028</b><span>Moving from Marlow to Maidenhead: 75,358 sq ft, up to 1,200 desks</span></div></div>
+<div class="bc"><h5>Dates to know</h5>
+<div class="bi"><span class="d">31 July</span><b>Financial year end</b><span>FY27 runs 1 Aug 2026 to 31 Jul 2027</span></div>
+<div class="bi"><span class="d">March</span><b>Half-year results</b><span>FY26 half-year results came on 18 March 2026</span></div>
+<div class="bi"><span class="d">October</span><b>Full-year results</b><span>FY26 results came on 14 October 2026</span></div>
+<div class="bi"><span class="d">21 Dec 2026</span><b>Final dividend paid</b><span>21.6p per share</span></div></div>
+<div class="bc"><h5>Culture</h5>
+<div class="bi"><b>Values</b><span>Passion, fun, intelligence, responsibility and community</span></div>
+<div class="bi"><b>Great Place to Work</b><span>Certified in the UK, Ireland and USA; 4th in the Super Large category (2026)</span></div>
+<div class="bi"><b>Employees first</b><span>"We help customers to use technology to succeed, by putting our employees first"</span></div>
+<div class="bi"><b>3,036 people</b><span>At 31 July 2026; average headcount up 10.8%</span></div></div></div></div></div><div class="vleg"><span>Sources: Softcat FY26 results and analyst presentation; IT Channel Oxygen and Maidenhead Advertiser (20 Nov 2026); Softcat LinkedIn; Softcat job adverts; Wikipedia (Birmingham office, 2019).</span></div></div></div>
+ <div class="exp open"><button aria-expanded="true"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg> Explanation <small>what every item means</small></button><div class="eb nb"><h3>Where Softcat works</h3>
+<ul>
+<li><b>UK and Ireland offices</b> – Marlow (headquarters), London, Birmingham, Manchester, Leeds, Bristol, Newcastle, South Coast, Glasgow and Dublin. Birmingham is the office for this role.</li>
+<li><b>International</b> – offices in the USA and Singapore; GDT adds Dallas and Bangalore.</li>
+<li><b>New headquarters by summer 2028</b> – moving from Marlow to Maidenhead: 75,358 sq ft with up to 1,200 desks.</li>
+</ul>
+<h3>Dates to know</h3>
+<ul>
+<li><b>31 July</b> – financial year end. FY27 runs from 1 August 2026 to 31 July 2027.</li>
+<li><b>March</b> – half-year results. FY26 half-year results came on 18 March 2026.</li>
+<li><b>October</b> – full-year results. FY26 results came on 14 October 2026.</li>
+<li><b>21 December 2026</b> – final dividend of 21.6p per share paid.</li>
+</ul>
+<h3>Culture</h3>
+<ul>
+<li><b>Values</b> – passion, fun, intelligence, responsibility and community.</li>
+<li><b>Great Place to Work</b> – certified in the UK, Ireland and the USA; 4th in the Super Large category in 2026.</li>
+<li><b>Employees first</b> – "We help customers to use technology to succeed, by putting our employees first."</li>
+<li>3,036 people at 31 July 2026; average headcount up 10.8%.</li>
+</ul>
+<div class="dside">
+<h3>From Dell's side</h3>
+<ul>
+<li>Dell's year ends late January and Softcat's on 31 July, so their quarters end in almost the same months.</li>
+<li>Dell's quarters end late April, July, October and January. Softcat's end in October, January, April and July. So both can review the same quarter together.</li>
+</ul>
+</div>
+<div class="src">Sources: Softcat FY26 results and analyst presentation; IT Channel Oxygen and Maidenhead Advertiser (20 Nov 2026); Softcat LinkedIn; Softcat job adverts.</div></div></div>
+</section>
+<nav class="next"><a href="dell.html"><small>← Previous guide</small><b>Dell Technologies</b></a><a class="r" href="role.html"><small>Next guide →</small><b>The role</b></a></nav>
+</main></div>
+<footer class="foot"><div class="wrap"><span>Personal study notes by Vahid Mohammadi · figures from public sources, November 2026.</span><span>Not affiliated with or endorsed by Softcat plc or Dell Technologies. Names and logos belong to their owners.</span></div></footer>
+<button class="totop" aria-label="Back to top"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 15 6-6 6 6"/></svg></button>
+<div class="ov sheet" id="sheet"><div class="scrim" data-close></div><div class="pan"><a href="index.html"><i style=background:linear-gradient(135deg,#643466_50%,#0076CE_50%)></i>Home</a><a href="dell.html"><i style=background:#0076CE></i>Dell</a><a href="softcat.html"><i style=background:#643466></i>Softcat</a><a href="role.html"><i style=background:#E8A13A></i>The role</a><a href="cv.html"><i style=background:#16111C></i>My CV</a></div></div>
+<div class="ov" id="search"><div class="scrim" data-close></div><div class="sbox">
+ <div class="sin"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" placeholder="Search topics, products, people…" autocomplete="off" spellcheck="false"><button class="xb" data-close aria-label="Close">✕</button></div>
+ <div class="res" id="res"></div><div class="shint"><span>↑ ↓ move</span><span>Enter open</span><span>Esc close</span></div></div></div>
+<script src="assets/search.js"></script>
+<script src="assets/site.js"></script>
+
+</body>
+</html>
